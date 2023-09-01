@@ -1,6 +1,6 @@
 # Use cases
 
-**TIM's primary use case is building audio/video indexes for [OHMS Viewer](http://oralhistoryonline.org) and [Aviary index](https://www.aviaryplatform.com/) displays by creating and editing OHMS.xml files.** 
+**TIM's primary use case is building audio/video indexes for [OHMS Viewer](http://oralhistoryonline.org) and [Aviary](https://www.aviaryplatform.com/) displays by creating and editing OHMS.xml files.** 
 
 Uses for TIM so far:
 * WebVTT file creator
