@@ -8,7 +8,7 @@ TIM functions as a general workspace for post-facto a/v indexing for long-form r
 * Lectures, symposia, presentations
 * Livestreams...
 
-Experimental use cases include:
+Existing experimental use cases include:
 * WebVTT file creator
 * ASR transcript editor
 * Live notetaking
