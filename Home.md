@@ -116,7 +116,3 @@ These fields are needed if OMHS XML compatible indexing metadata export is desir
 	* JSON
 	
     Select an option and click the blue **Export** button. Your browser will initiate a file download to your local computer. 
-    
-## Local Installation
-
-To install **TIM** on your local computer and run the web app in your browser without the need for a network connection, please refer to the local installation instructions in the **[Wiki for full user guide and documentation](https://github.com/cartograforce/tim/wiki)**
