@@ -1,5 +1,7 @@
 ## Introduction
 
+### Timecode Indexing Module (TIM): App for creating and editing OHMS XML (and other A/V index formats)
+
 **TIM** is a workspace for **creating, developing, and refining timecodes and other metadata** for multimedia audio/video interfaces. Timecode indexes can be added simply by typing keyboard shortcut commands and descriptive text/keywords/synopses in the editing window at any point in the media file. 
 
 Jump right in with the **[Quick Start Instructions](#quick-start-instructions)** below, or see the **[full user guide and documentation](https://github.com/cartograforce/tim/blob/master/TIM-User-Manual.md)** on all features.
