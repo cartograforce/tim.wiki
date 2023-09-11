@@ -1,8 +1,8 @@
-.Main 1
+./wiki[Home]
 [%collapsible]
 ====
-. link:./subitem1[Subitem 1]
-. link:./subitem2[Subitem 2]
+. link:./wiki#introduction)[Introduction]
+. link:./wiki#about-tim-and-av-media-transcription-and-indexing[About TIM and AV Media Transcription and Indexing
 ====
 .Main 2
 [%collapsible]
