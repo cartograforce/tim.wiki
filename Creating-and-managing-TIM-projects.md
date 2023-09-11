@@ -24,7 +24,7 @@ _Figure 2: The Create menu allows users to start a new project or continue a pre
 
 ## Load video
 
-To load an A/V file to work with in TIM, users can upload a local media file or provide a video URL. 
+To load an A/V file to work with in TIM, users can upload a local media file or provide a video URL. You can load any media file that has playback support in your browser.
 
 Load local media file: 
 
@@ -37,6 +37,9 @@ Load video via URL
 1. Enter a valid video URL into the text box provided under “_or load URL_”
 2. Press the **Load** button 
 3. A video player will appear in the TIM workspace with the video loaded
+
+	* *YouTube, Vimeo, Soundcloud and various other media streaming platform page URLs can be pasted into the **URL** field as-is, others may require a direct link to the media file itself to load.*
+	* *If the media file loads properly a green check mark icon will appear at the end of the URL. If TIM is not able to load a media file from the URL, a red warning icon will appear instead.*
 
 ![](https://lh5.googleusercontent.com/U54VNeuUkLo4GoYqt9BSIINN4_ZTFNaQ365qg6oDlJSXr8D-qxYaj7aqyZ7dcNikPFQJ0fj-sJzLZtxZfJItq00CNigDyy409W0ACKTKodnUq99bRncYp2RMKEwn4ZSYuZQ9ijVrIQWoQXwav_iwad0)
 _Figure 3: Options for loading media in TIM._
