@@ -5,7 +5,7 @@
 
 ### [Overview](https://github.com/cartograforce/tim/wiki/Overview)
 
-# [Creating and Managing TIM Projects](https://github.com/cartograforce/tim/wiki/Creating-and-managing-TIM-projects)
+### [Creating and Managing TIM Projects](https://github.com/cartograforce/tim/wiki/Creating-and-managing-TIM-projects)
 1. [Starting in TIM](https://github.com/cartograforce/tim/wiki/Creating-and-managing-TIM-projects#starting-in-tim)
 2. [Load Video](https://github.com/cartograforce/tim/wiki/Creating-and-managing-TIM-projects#load-video)
 3. [Saving Your Work in TIM](https://github.com/cartograforce/tim/wiki/Creating-and-managing-TIM-projects#saving-your-work-in-tim)
