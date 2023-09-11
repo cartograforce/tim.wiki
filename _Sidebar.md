@@ -1,4 +1,5 @@
 ### [Home](https://github.com/cartograforce/tim/wiki)
+
 1. [Introduction](https://github.com/cartograforce/tim/wiki#introduction)
 2. [About TIM and A/V media transcription and indexing](https://github.com/cartograforce/tim/wiki#about-tim-and-av-media-transcription-and-indexing)
 3. [Quick Start Instructions](https://github.com/cartograforce/tim/wiki#quick-start-instructions)
@@ -11,11 +12,3 @@
 3. [Saving Your Work in TIM](https://github.com/cartograforce/tim/wiki/Creating-and-managing-TIM-projects#saving-your-work-in-tim)
 
 ### [Future Expansion](https://github.com/cartograforce/tim/wiki/Future-Expansion)
-
-
-.Main 1
-[%collapsible]
-====
-. link:./subitem1[Subitem 1]
-. link:./subitem2[Subitem 2]
-====
