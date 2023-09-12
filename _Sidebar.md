@@ -14,5 +14,7 @@
 ### [Advanced Topics](https://github.com/cartograforce/tim/wiki/Advanced-Topics)
 
 1. [Settings](https://github.com/cartograforce/tim/wiki/Advanced-Topics#settings)
+2. [TIM via Command Line](https://github.com/cartograforce/tim/wiki/Advanced-Topics#tim-via-command-line)
+3. [Structure of TIM's JSON File](https://github.com/cartograforce/tim/wiki/Advanced-Topics#structure-of-tims-json-file)
 
 ### [Future Expansion](https://github.com/cartograforce/tim/wiki/Future-Expansion)
