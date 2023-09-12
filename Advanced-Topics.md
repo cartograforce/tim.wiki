@@ -1,8 +1,9 @@
 # Settings  
 The default Settings for TIM are shown in the figure below. All selections pertain to a particular browser application (e.g., Chrome, Firefox, etc.) and persist and between sessions/tabs.
 
-[Settings screen shot]
-The default setting on the Settings menu panel in TIM
+![Settings screen shot](https://user-images.githubusercontent.com/44659242/235053047-cd044f7a-faa7-4172-8239-a581827e5d88.png)
+
+_Fig. 1 The default setting on the Settings menu panel in TIM_
 
 
 **"Add timecode when copying transcript to Notes"**
