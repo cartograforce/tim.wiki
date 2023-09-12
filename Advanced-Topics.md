@@ -40,7 +40,7 @@ Install the following prerequisite on your computer.
 
 In your command line terminal, navigate to a preferred directory for the local installation of the TIM repository. ($ = command line in the current directory, comments in pink)
 
-Command snippet: Commands for TIM installation 
+[Command snippet: Commands for TIM installation]
 # Clone the TIM repository CODE SNIPPET
 <!---
 # Clone the TIM repository
@@ -53,9 +53,9 @@ $ npm install--->
 
 ## Running the application
 
-Before proceeding make sure that you have followed the [Installation](https://docs.google.com/document/d/169xxhq1oAwWXGWXv9960dMnOmUCN8EIzte-ZHk-1-wM/edit#heading=h.xns7cjh136wm) steps.
+Before proceeding make sure that you have followed the installation steps above.
 
-Command snippet: Command to run TIM application locally
+[Command snippet: Command to run TIM application locally]
 <!---# Within the tim directory, start the application 
 $ npm start--->
 
