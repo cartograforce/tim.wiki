@@ -15,6 +15,8 @@
 
 ### [The TIM Workspace](https://github.com/cartograforce/tim/wiki/The-TIM-Workspace)
 
+### [Building an OHMS or Aviary Index](https://github.com/cartograforce/tim/wiki/Building-an-OHMS-or-Aviary-Index)
+
 ### [Advanced Topics](https://github.com/cartograforce/tim/wiki/Advanced-Topics)
 
 1. [Settings](https://github.com/cartograforce/tim/wiki/Advanced-Topics#settings)
