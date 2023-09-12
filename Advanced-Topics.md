@@ -40,7 +40,6 @@ Install the following prerequisite on your computer.
 
 In your command line terminal, navigate to a preferred directory for the local installation of the TIM repository. ($ = command line in the current directory, comments in pink)
 
-
 Command snippet: Commands for TIM installation 
 # Clone the TIM repository CODE SNIPPET
 <!---
