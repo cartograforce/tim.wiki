@@ -4,7 +4,7 @@ Figure 3 is a workflow diagram for TIM that expands on the [Conceptual Diagram](
 
 ![](
 https://user-images.githubusercontent.com/44659242/231949774-d25a35cf-1d37-4b4a-8f9e-155a39313739.png)
-_Figure 3. Workflow diagram for TIM_
+_Workflow diagram for TIM_
 
 ## Starting in TIM
 
@@ -20,7 +20,7 @@ To work in TIM, choose an option from the “Create” menu: - **New Project** 
   - Other document types in this menu are rarely used. They may be removed in the next version of TIM.
 
 ![](https://user-images.githubusercontent.com/44659242/231949872-f8871c0a-4ebb-4221-95aa-991e5a53fcec.png)
-_Figure 4: The Create menu allows users to start a new project or continue a previously created JSON-saved project._
+_The Create menu allows users to start a new project or continue a previously created JSON-saved project._
 
 ## Load video
 
@@ -43,13 +43,13 @@ Load video via URL
 
 
 ![](https://user-images.githubusercontent.com/44659242/231949945-bcfdae5c-3890-4eb7-a796-90dc4053f814.png)
-_Figure 5: Options for loading media in TIM._
+_Options for loading media in TIM._
 
 ## Saving your work in TIM
 
 TIM is a web-based application for modern browsers, i.e., it functions entirely "client-side" with no database required, meaning **there is no available file storage**. Files auto-saved in TIM are kept within the local computer in the browser’s local, short-term storage. Users need to actively manage TIM files individually by exporting and importing “Project JSON” files. Active TIM projects can be saved in JSON format, which retains the location of the active media file, of any transcript active in the transcript area, and of the contents of the notes field of the TIM Editor and its markdown code. Projects can be saved and exported as JSON by clicking the save icon button on the top right corner of the page, or selected as an option under the “Export” icon next to it. (Note: if transcript or media files associated with a particular Project JSON file get moved on your local computer between uses, they will need to be located and reloaded when the project is reopened. Naming your media, .vtt files, and the Project JSON file with some uniform components, like the last name of an interviewee, is helpful in keeping things together and easier to find if they are in different places.)
 
 ![](https://user-images.githubusercontent.com/44659242/231950236-4106e4fb-fffa-4c03-9081-3d974b27dc71.png)
-_Figure 6: Location of the “Save” button, to save as “Project JSON”_
+_Location of the “Save” button, to save as “Project JSON”_
 
 For creating OHMS/Aviary indexes, marked-down text in TIM needs to be saved as “XML (OHMS)” files (see “Building an OHMS or Aviary index” below). Data can also be formulated as closed captioning or subtitle formats (.vtt files) or in generic formats (.txt and .csv) for a variety of uses. 
