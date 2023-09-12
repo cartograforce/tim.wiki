@@ -10,19 +10,19 @@ The default setting on the Settings menu panel in TIM
 When this setting is checked, text from the transcript panel that is copy/pasted to the TIM Editor “Notes” area will include the starting timecode associated with the text and appear as a general timecode. When the box is unchecked, only the text will be pasted. Note: Text must be in acceptable transcript formats such as WebVTT or SRT with timecodes included. 
 
 
-**Export Notes as Partial Transcript in OHMS XML**
+**"Export Notes as Partial Transcript in OHMS XML"**
 
 Any text between segment break timecodes that is not marked down will appear in TIM’s Preview tab in a field labeled Notes. When this setting is checked, Notes field contents will be assigned to the corresponding Partial Transcript field when exported as OHMS.xml. When unchecked, no data will appear in OHMS.xml Partial Transcript fields. Whether checked or unchecked, Notes field contents will appear in a column/field called “Notes” when exported to a CSV file.
 
-**Add sub-second timecodes**
+**"Add sub-second timecodes"**
 
 When this setting is checked, using the timecode shortcut keystroke will generate and display timecodes to the nearest milliseconds [hh:mm:ss.sss]. Note: This feature is untested and under certain conditions does not reflect millisecond precision but rather rounds down to the nearest second.
 
-**Skip forward and back increments (seconds)**
+**"Skip forward and back increments (seconds)"**
 
 The number entered will be the interval (in seconds) by which the media file will jump forward or backward when using the ctrl + [ and ctrl + ] keystrokes for navigation along the playbar/timeline.  
 
-**Interval between timecodes upon multi-timecode insertion (seconds)**
+**"Interval between timecodes upon multi-timecode insertion (seconds)"**
 
 The number entered will be the interval (in seconds) between timecodes when using the multi-timecode feature, i.e., generating 2 nearby timecodes by pressing ctrl + shift + j. 
 
