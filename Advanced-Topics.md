@@ -5,7 +5,7 @@ The default Settings for TIM are shown in the figure below. All selections perta
 The default setting on the Settings menu panel in TIM
 
 
-Add timecode when copying transcript to Notes
+**"Add timecode when copying transcript to Notes"**
 
 When this setting is checked, text from the transcript panel that is copy/pasted to the TIM Editor “Notes” area will include the starting timecode associated with the text and appear as a general timecode. When the box is unchecked, only the text will be pasted. Note: Text must be in acceptable transcript formats such as WebVTT or SRT with timecodes included. 
 
