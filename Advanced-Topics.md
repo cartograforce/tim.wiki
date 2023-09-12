@@ -40,25 +40,27 @@ Install the following prerequisite on your computer.
 
 In your command line terminal, navigate to a preferred directory for the local installation of the TIM repository. ($ = command line in the current directory, comments in pink)
 
-[Command snippet: Commands for TIM installation]
-# Clone the TIM repository CODE SNIPPET
-<!---
+Command snippet: Commands for TIM installation
+
+```
 # Clone the TIM repository
 $ git clone https://github.com/cartograforce/tim.git 
 # Go into the repository (i.e., into the new “tim” folder) 
 $ cd tim 
 # Install dependencies 
 $ npm install--->
-
+```
 
 ## Running the application
 
 Before proceeding make sure that you have followed the installation steps above.
 
-[Command snippet: Command to run TIM application locally]
-<!---# Within the tim directory, start the application 
-$ npm start--->
+Command snippet: Command to run TIM application locally
 
+```
+# Within the tim directory, start the application 
+$ npm start
+```
 
 This will run the application locally on your computer. Visit http://localhost:3000/ to view it in the browser.
 
