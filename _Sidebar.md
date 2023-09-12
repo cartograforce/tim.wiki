@@ -11,4 +11,8 @@
 2. [Load Video](https://github.com/cartograforce/tim/wiki/Creating-and-managing-TIM-projects#load-video)
 3. [Saving Your Work in TIM](https://github.com/cartograforce/tim/wiki/Creating-and-managing-TIM-projects#saving-your-work-in-tim)
 
+###[Advanced Topics](https://github.com/cartograforce/tim/wiki/Advanced-Topics)
+
+1. [Settings](https://github.com/cartograforce/tim/wiki/Advanced-Topics#settings)
+
 ### [Future Expansion](https://github.com/cartograforce/tim/wiki/Future-Expansion)
