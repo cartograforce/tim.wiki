@@ -66,6 +66,6 @@ https://docs.google.com/document/d/169xxhq1oAwWXGWXv9960dMnOmUCN8EIzte-ZHk-1-wM/
 
 # Structure of TIM’s JSON file
 
-The code snippet below displays the structure of the TIM Project JSON, as exported from TIM for the “Interview with Steve Zahn” project. (For reference, the same indexed interview can be seen in OHMS, [here](https://nunncenter.net/ohms-spokedb/render.php?cachefile=2013oh132_ww401_ohm.xml).
+The code snippet below displays the structure of the TIM Project JSON, as exported from TIM for the “Interview with Steve Zahn” project. (For reference, the same indexed interview can be seen in OHMS, [here](https://nunncenter.net/ohms-spokedb/render.php?cachefile=2013oh132_ww401_ohm.xml).)
 
 [Code snippet: Structure of TIM Project JSON file]
