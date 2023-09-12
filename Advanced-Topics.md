@@ -1,4 +1,4 @@
-# Settings  
+## Settings  
 The default Settings for TIM are shown in the figure below. All selections pertain to a particular browser application (e.g., Chrome, Firefox, etc.) and persist and between sessions/tabs.
 
 ![Settings screen shot](https://user-images.githubusercontent.com/44659242/235053047-cd044f7a-faa7-4172-8239-a581827e5d88.png)
@@ -29,9 +29,9 @@ The number entered will be the interval (in seconds) between timecodes when usin
 
 
 
-# TIM via command line 
+## TIM via command line 
 
-## Local Installation 
+### Local Installation 
 You can clone a copy of TIM and install and run it locally on a PC or mac using the following tools and instructions through the command line. (PC: run > cmd; Mac: via Terminal app)
 
 Install the following prerequisite on your computer. 
@@ -52,7 +52,7 @@ $ cd tim
 $ npm install--->
 ```
 
-## Running the application
+### Running the application
 
 Before proceeding make sure that you have followed the installation steps above.
 
@@ -65,7 +65,7 @@ $ npm start
 
 This will run the application locally on your computer. Visit http://localhost:3000/ to view it in the browser.
 
-# Structure of TIM’s JSON file
+## Structure of TIM’s JSON file
 
 The code snippet below displays the structure of the TIM Project JSON, as exported from TIM for the “Interview with Steve Zahn” project. (For reference, the same indexed interview can be seen in OHMS, [here](https://nunncenter.net/ohms-spokedb/render.php?cachefile=2013oh132_ww401_ohm.xml).)
 
