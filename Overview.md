@@ -2,4 +2,4 @@ The **Timecode Indexing Module (TIM)** is a browser-based tool for creating, edi
 
 ![Conceptual Diagram](https://user-images.githubusercontent.com/44659242/231949562-0693bf03-5370-4d8a-986a-8a44611fb1ae.png)
 
-_Figure 1. Conceptual diagram of the Timecode Indexing Module (TIM)._
+_Conceptual diagram of the Timecode Indexing Module (TIM)._
