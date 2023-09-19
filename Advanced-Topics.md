@@ -36,7 +36,9 @@ View a WebVTT index of and Oral History Association conference session below. Or
 ![WebVTT in Aviary](https://github.com/cartograforce/tim/blob/master/public/assets/04_WebVTTIndex.png)
 _Index in WebVTT format for a conference session from the [Oral History Association 2021 Annual Meeting](https://oralhistory.aviaryplatform.com/collection?)._
 
-WebVTT syntax for a hierarchical index of a OHA 2021 [conference session](https://oralhistory.aviaryplatform.com/collections/1682/collection_resources/53215/index) on indexing:
+WebVTT syntax for a hierarchical index of a OHA 2021 [conference session](https://oralhistory.aviaryplatform.com/collections/1682/collection_resources/53215/index) on indexing. Time ranges that overlap later time ranges display as a bold-type "parent" and an intented "child."
+
+
 ```
 WEBVTT
 
