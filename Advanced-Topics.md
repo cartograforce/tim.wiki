@@ -68,25 +68,18 @@ Roundtable Part 2: Evolution of your system and indexing methods
 WebVTT can be optimal for indexing long-form audio/video content that is not oral history, and/or contains content that is otherwise not optimal for the OHMS.xml format. The OHMS.xml format has several fields available for indexing. WebVTT simplifies the options to include only two timecode fields and two descriptive fields for each index point. 
 
 _Table: WebVTT syntax compared to OHMS.xml_
-<html>
-<body>
-<!--StartFragment--><b style="font-weight:normal;" id="docs-internal-guid-19973c1f-7fff-3582-7c15-51f396530b05"><div dir="ltr" style="margin-left:0pt;" align="left">
 
-Indexing Metadata Parameter | WebVTT syntax | OHMS.xml fields
--- | -- | -- |
-InPoint Timecode | hh.mm.ss.sss --> | time
-OutPoint Timecode | --> hh.mm.ss.sss |  
-Title of segment | Caption # / label | title
-Description of segment | Caption text | synopsis
-Keywords |   | keywords
-Subjects |   | subjects
-Transcript excerpt |   | partial_transcript
-Location data |   | gpspoints
-Links |   | hyperlinks
-
-</div><br /></b><!--EndFragment-->
-</body>
-</html>
+| Indexing Metadata Parameter | WebVTT syntax | OHMS.xml fields |
+|-- | -- | -- |
+|InPoint Timecode | hh.mm.ss.sss --> |time|
+|OutPoint Timecode | --> hh.mm.ss.sss |  |
+|Title of segment | Caption # / label | title|
+|Description of segment | Caption text | synopsis|
+|Keywords |   | keywords|
+|Subjects |   | subjects|
+|Transcript excerpt |   | partial_transcript|
+|Location data |   | gpspoints|
+|Links |   |hyperlinks|
 
 | TIM / OHMS XML Metadata Field | TIM Notes View Markdown Format | Comments <br/>```Markdown Syntax Example```|
 | ------------- | ------------- | ----------- |
@@ -95,20 +88,8 @@ Links |   | hyperlinks
 | **Synopsis** |Single right carat symbol followed by text| ```>Synopsis text block``` |
 |**Comments / free form text in TIM Notes**|Text not formatted in Markdown|*"Export Notes as Partial Transcript in OHMS XML"* **unchecked in Settings**|
 
-NOTHING
-| Indexing Metadata Parameter | WebVTT syntax | OHMS.xml fields |
-|-- | -- | -- |
-|InPoint Timecode | hh.mm.ss.sss --> |<time>|
-|OutPoint Timecode | --> hh.mm.ss.sss |  |
-|Title of segment | Caption # / label | title|
-|Description of segment | Caption text | synopsis|
-|Keywords |   | keywords|
-|Subjects |   | subjects|
-|Transcript excerpt |   | partial_transcript|
-|Location data |   | gpspoints|
-|Links |   |<hyperlinks>|
 
-NOTHING
+
 
 ## TIM via command line 
 
