@@ -38,7 +38,7 @@ _Index in WebVTT format for a conference session from the [Oral History Associat
 
 ### WebVTT syntax
 
-WebVTT is written as a basic text file with a specific architecture. Time ranges typically follow each other in sequence.
+WebVTT is written as a basic text file with a specific architecture. Time ranges typically follow each other in sequence with a space in between.
 
 ```
 WebVTT
@@ -46,6 +46,12 @@ WebVTT
 [Caption # / label] (optional)
 hh.mm.ss.sss --> hh.mm.ss.sss
 [Caption text] (primary description)
+
+[Caption # / label] (optional)
+hh.mm.ss.sss --> hh.mm.ss.sss
+[Caption text] (primary description)
+
+[Caption # / label] (optional)
 ```
 
 WebVTT as an Aviary index is interpreted slightly differently. It has the same general architecture as for subtitles, but the caption # / label above the timecodes is the position for each index point's "Title." Effectively, this is a required field for an Aviary index. Text below the timecodes for an Aviary index is secondary, and optional.
