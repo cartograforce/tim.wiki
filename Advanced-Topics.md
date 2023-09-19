@@ -114,7 +114,7 @@ _Table: WebVTT syntax compared to OHMS.xml_
 
 ### How to make a WebVTT in TIM
 
-**To develop a WebVTT file in TIM, simply copy paste an existing WebVTT file into the TIM Editor and use it as a template.** In the TIM Editor, one can hand edit entries, copy/paste them, overwrite timecodes with more refined ones, etc. For the example above, the WebVTT file was created as a combination of editing/reducing and OHMS.xml index, .... 
+**To develop a WebVTT file in TIM, simply copy paste an existing WebVTT file into the TIM Editor and use it as a template.** In the TIM Editor, one can hand edit entries, copy/paste them, check timecodes and adjust or overwrite them with more refined ones, etc. For the [example above], the WebVTT file was created as a combination of editing/reducing an OHMS.xml index, adapting it to the WebVTT syntax, and loading it in to check aesthetics Aviary.  
 
 To **create a basic WebVTT file from scratch** in TIM, simply apply the TIM markdown syntax in a manner similar to creating and OHMS.xml file. The "OutPoints" for each timecode entry will automatically set to the InPoint of the subsequent entry. 
 
