@@ -73,13 +73,13 @@ Indexing Metadata Parameter | WebVTT syntax | OHMS.xml fields
 -- | -- | -- |
 InPoint Timecode | hh.mm.ss.sss --> | time
 OutPoint Timecode | --> hh.mm.ss.sss |  
-Title of segment | Caption # / label | <title
-Description of segment | Caption text | <synopsis
-Keywords |   | <keywords
-Subjects |   | <subjects
-Transcript excerpt |   | <partial_transcript>
-Location data |   | <gpspoints>
-Links |   | <hyperlinks>
+Title of segment | Caption # / label | title
+Description of segment | Caption text | synopsis
+Keywords |   | keywords
+Subjects |   | subjects
+Transcript excerpt |   | partial_transcript
+Location data |   | gpspoints
+Links |   | hyperlinks
 
 </div><br /></b><!--EndFragment-->
 </body>
