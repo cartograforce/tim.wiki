@@ -33,7 +33,7 @@ TIM can be used to create and edit WebVTT files, a format typically used for vid
 
 Example: Select “Index in WebVTT Format (with parent/child hierarchy)” under the Index menu, [here](https://oralhistory.aviaryplatform.com/collections/1682/collection_resources/53215/index).
 
-![WebVTT in Aviary](public/assets/04_WebVTTIndex.png)
+![WebVTT in Aviary](https://github.com/cartograforce/tim/blob/master/public/assets/04_WebVTTIndex.png)
 
 ## TIM via command line 
 
