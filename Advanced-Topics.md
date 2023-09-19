@@ -88,8 +88,26 @@ Links |   | hyperlinks
 </body>
 </html>
 
+| TIM / OHMS XML Metadata Field | TIM Notes View Markdown Format | Comments <br/>```Markdown Syntax Example```|
+| ------------- | ------------- | ----------- |
+| **Segment Break*** |Single timecode, on its own line, no space before or after| ```[00:03:33]``` |
+| **Section Title*** |Single hashtag symbol followed by text| ```#Section Title ``` |
+| **Synopsis** |Single right carat symbol followed by text| ```>Synopsis text block``` |
+|**Comments / free form text in TIM Notes**|Text not formatted in Markdown|*"Export Notes as Partial Transcript in OHMS XML"* **unchecked in Settings**|
 
-
+NOTHING
+| Indexing Metadata Parameter | WebVTT syntax | OHMS.xml fields |
+|-- | -- | -- |
+|InPoint Timecode | hh.mm.ss.sss --> | time|
+|OutPoint Timecode | --> hh.mm.ss.sss |  |
+|Title of segment | Caption # / label | title|
+|Description of segment | Caption text | synopsis|
+|Keywords |   | keywords|
+|Subjects |   | subjects|
+|Transcript excerpt |   | partial_transcript|
+|Location data |   | gpspoints|
+|Links |   | hyperlinks|
+NOTHING
 
 ## TIM via command line 
 
