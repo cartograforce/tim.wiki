@@ -94,7 +94,9 @@ Roundtable Part 2: Evolution of your system and indexing methods
 00:39:05.002 --> 00:59:00.001
 ```
 
-WebVTT can be optimal for indexing long-form audio/video content that is not oral history, and/or contains content that is otherwise not optimal for the OHMS.xml format. The OHMS.xml format has several fields available for indexing. WebVTT simplifies the options to include only two timecode fields and two descriptive fields for each index point. 
+### Why WebVTT?
+
+WebVTT can be optimal for indexing long-form audio/video content that is not oral history, and/or contains content that is otherwise not optimal for the OHMS.xml format. The OHMS.xml format has several fields available for indexing. WebVTT simplifies the options to include only two timecode fields and two descriptive fields for each index point. Web VTT also has the hierarchical display option in Aviary, shown above. 
 
 _Table: WebVTT syntax compared to OHMS.xml_
 
@@ -109,6 +111,8 @@ _Table: WebVTT syntax compared to OHMS.xml_
 |Transcript excerpt |   | partial_transcript|
 |Location data |   | gpspoints|
 |Links |   |hyperlinks|
+
+### How to make a WebVTT in TIM
 
 To **create** a basic WebVTT file from scratch in TIM, simply apply the TIM markdown syntax in a manner similar to creating and OHMS.xml file. 
 
