@@ -77,9 +77,9 @@ Title of segment | Caption # / label | <title
 Description of segment | Caption text | <synopsis
 Keywords |   | <keywords
 Subjects |   | <subjects
-Transcript excerpt |   | <partial_transcript
-Location data |   | <gpspoints
-Links |   | <hyperlinks
+Transcript excerpt |   | <partial_transcript>
+Location data |   | <gpspoints>
+Links |   | <hyperlinks>
 
 </div><br /></b><!--EndFragment-->
 </body>
