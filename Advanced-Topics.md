@@ -35,6 +35,8 @@ Example: Select “Index in WebVTT Format (with parent/child hierarchy)” under
 
 ![WebVTT in Aviary](https://github.com/cartograforce/tim/blob/master/public/assets/04_WebVTTIndex.png)
 
+_Index for a [conference session](https://oralhistory.aviaryplatform.com/collections/1682/collection_resources/53215/description) from the Oral History Association [2021 Annual Meeting](https://oralhistory.aviaryplatform.com/collection?)._
+
 ## TIM via command line 
 
 ### Local Installation 
