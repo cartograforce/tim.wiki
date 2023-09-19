@@ -29,9 +29,7 @@ The number entered will be the interval (in seconds) between timecodes when usin
 
 ## Creating and editing WebVTT files
 
-TIM can be used to create and edit WebVTT files, a format typically used for video subtitles. The format is ideal for creating indexes in Aviary , where WebVTT index entries can be displayed in hierarchical form. 
-
-**Example: Select “Index in WebVTT Format (with parent/child hierarchy)” under the Index menu, [here](https://oralhistory.aviaryplatform.com/collections/1682/collection_resources/53215/index).**
+TIM can be used to create and edit WebVTT files, a format typically used for video subtitles. The format is ideal for creating indexes in Aviary , where WebVTT index entries can be displayed in hierarchical form. [Douglas Lambert](https://orcid.org/0000-0003-3896-8685) created such an index in the TIM Editor as one of several indexes he described in the [Oral History Review](https://oralhistoryreview.org/lambert-ohi/). To view it directly, select “Index in WebVTT Format (with parent/child hierarchy)” under the Index menu on the Oral History Association's [Aviary platform](https://oralhistory.aviaryplatform.com/collections/1682/collection_resources/53215/index).
 
 ![WebVTT in Aviary](https://github.com/cartograforce/tim/blob/master/public/assets/04_WebVTTIndex.png)
 _Index in WebVTT format for a conference session from the [Oral History Association 2021 Annual Meeting](https://oralhistory.aviaryplatform.com/collection?)._
