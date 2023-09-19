@@ -114,7 +114,9 @@ _Table: WebVTT syntax compared to OHMS.xml_
 
 ### How to make a WebVTT in TIM
 
-To **create** a basic WebVTT file from scratch in TIM, simply apply the TIM markdown syntax in a manner similar to creating and OHMS.xml file. 
+**To develop a WebVTT file in TIM, simply copy paste an existing WebVTT file into the TIM Editor and use it as a template.** In the TIM Editor, one can hand edit entries, copy/paste them, overwrite timecodes with more refined ones, etc. For the example above, the WebVTT file was created as a combination of editing/reducing and OHMS.xml index, .... 
+
+To **create a basic WebVTT file from scratch** in TIM, simply apply the TIM markdown syntax in a manner similar to creating and OHMS.xml file. The "OutPoints" for each timecode entry will automatically set to the InPoint of the subsequent entry. 
 
 
 _Table: Mapping TIM markdown to WebVTT syntax._
@@ -125,6 +127,7 @@ _Table: Mapping TIM markdown to WebVTT syntax._
 |OutPoint Timecode | (Next Segment Break) |     "     |     "     |
 |Title of segment |Section Title |Single hashtag symbol followed by text| ```#Section Title ``` |
 |Description of segment |Synopsis|Single right carat symbol followed by text| ```>Synopsis text block``` |
+
 
 
 ## TIM via command line 
