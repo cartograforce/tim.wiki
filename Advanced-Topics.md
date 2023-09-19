@@ -36,6 +36,19 @@ View a WebVTT index of and Oral History Association conference session below. Or
 ![WebVTT in Aviary](https://github.com/cartograforce/tim/blob/master/public/assets/04_WebVTTIndex.png)
 _Index in WebVTT format for a conference session from the [Oral History Association 2021 Annual Meeting](https://oralhistory.aviaryplatform.com/collection?)._
 
+###WebVTT syntax
+
+WebVTT is written as a basic text file with a specific architecture. 
+
+'''
+WebVTT
+
+[Caption # / label] (optional)
+hh.mm.ss.sss --> hh.mm.ss.sss
+[Caption text] (primary description)
+'''
+
+
 WebVTT syntax for a hierarchical index of a OHA 2021 [conference session](https://oralhistory.aviaryplatform.com/collections/1682/collection_resources/53215/index) on indexing. Time ranges that overlap later time ranges display as a bold-type "parent" and an intented "child."
 
 
@@ -80,6 +93,9 @@ _Table: WebVTT syntax compared to OHMS.xml_
 |Transcript excerpt |   | partial_transcript|
 |Location data |   | gpspoints|
 |Links |   |hyperlinks|
+
+To **create** a basic WebVTT file from scratch in TIM, simply apply the TIM markdown syntax in a manner similar to creating and OHMS.xml file. 
+
 
 _Table: Mapping TIM markdown to WebVTT syntax._
 
