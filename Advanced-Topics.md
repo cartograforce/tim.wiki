@@ -37,6 +37,34 @@ TIM can be used to create and edit WebVTT files, a format typically used for vid
 
 _Index in WebVTT format for a [conference session](https://oralhistory.aviaryplatform.com/collections/1682/collection_resources/53215/description) from the Oral History Association [2021 Annual Meeting](https://oralhistory.aviaryplatform.com/collection?)._
 
+
+
+```
+WEBVTT
+
+Oral history timecode indexing and annotation: Decisions behind an emerging art
+00:00:00.000 --> 00:06:30.001
+
+Introduction
+00:00:06.001 --> 00:00:30.000
+Chair introduces session participants, gives indexing example, shares some Oral History Indexing (OHI) terminology: “time access” and “thematic access”
+
+Roundtable Part 1: Indexing systems and basic practice
+00:08:17.002 --> 00:39:00.001
+
+Crispin Brooks: The Shoah Foundation Visual History Archive
+00:08:39.000 --> 00:21:00.000
+
+Joey Balfour: The Digital Collections of the National WWII Museum
+00:21:20.500 --> 00:30:00.000
+
+Doug Boyd: The Louie B. Nunn Center for Oral History; OHMS
+00:29:38.000 --> 00:39:00.000
+
+Roundtable Part 2: Evolution of your system and indexing methods
+00:39:05.002 --> 00:59:00.001
+```
+
 ## TIM via command line 
 
 ### Local Installation 
