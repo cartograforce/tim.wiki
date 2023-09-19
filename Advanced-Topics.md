@@ -27,7 +27,13 @@ The number entered will be the interval (in seconds) by which the media file wil
 
 The number entered will be the interval (in seconds) between timecodes when using the multi-timecode feature, i.e., generating 2 nearby timecodes by pressing ctrl + shift + j. 
 
+## Creating and editing WebVTT files
 
+TIM can be used to create and edit WebVTT files, a format typically used for video subtitles. The format is ideal for creating indexes in Aviary , where WebVTT index entries can be displayed in hierarchical form. 
+
+Example: Select “Index in WebVTT Format (with parent/child hierarchy)” under the Index menu, [here](https://oralhistory.aviaryplatform.com/collections/1682/collection_resources/53215/index).
+
+![WebVTT in Aviary](public/assets/04_WebVTTIndex.png)
 
 ## TIM via command line 
 
