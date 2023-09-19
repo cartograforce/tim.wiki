@@ -38,7 +38,7 @@ _Index in WebVTT format for a conference session from the [Oral History Associat
 
 ### WebVTT syntax
 
-WebVTT is written as a basic text file with a specific architecture, beginning with "WebVTT" as the first word on the first line (saved as ".vtt"). Time ranges for entries typically follow each other in sequence, with each entry separated by a paragraph break.
+WebVTT is written as a basic text file (saved as ".vtt") with a specific architecture, beginning with "WebVTT" as the first word on the first line. Time ranges for entries typically follow each other in sequence, with each entry separated by a paragraph break.
 
 ```
 WebVTT
@@ -55,7 +55,7 @@ hh.mm.ss.sss --> hh.mm.ss.sss
 ...
 ```
 
-WebVTT as an Aviary index is interpreted slightly differently. It has the same general architecture as for subtitles, but text placed in the caption # / label **position above the timecodes is reserved for each index point's "title"**--effectively a required field for an Aviary index. Text below the timecodes for an Aviary index is secondary, an optional area for more detailed description.
+WebVTT as an Aviary index is interpreted slightly differently. It has the same general architecture as for subtitles, but text placed in the caption # / label position above the timecodes is reserved for each index point's "title"--effectively a required field for an Aviary index (and certainly for an OHMS index). Text below the timecodes for an Aviary index is secondary, an optional area for more detailed description.
  
 ```
 WebVTT
