@@ -48,6 +48,25 @@ hh.mm.ss.sss --> hh.mm.ss.sss
 [Caption text] (primary description)
 ```
 
+WebVTT as an Aviary index is interpreted slightly differently. It has the same general architecture as for subtitles, but the caption # / label above the timecodes is the position for each index point's "Title." Effectively, this is a required field for an Aviary index. Text below the timecodes for an Aviary index is secondary, and optional.
+ 
+```
+WebVTT
+(in Avairy)
+
+[Title] (optional)
+hh.mm.ss.sss --> hh.mm.ss.sss
+[Description] (secondary)
+```
+
+
+```
+WebVTT
+
+[Caption # / label] (optional)
+hh.mm.ss.sss --> hh.mm.ss.sss
+[Caption text] (primary description)
+```
 
 
 WebVTT syntax for a hierarchical index of a OHA 2021 [conference session](https://oralhistory.aviaryplatform.com/collections/1682/collection_resources/53215/index) on indexing. Time ranges that overlap later time ranges display as a bold-type "parent" and an intented "child."
