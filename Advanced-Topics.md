@@ -34,9 +34,9 @@ TIM can be used to create and edit WebVTT files, a format typically used for vid
 **Example: Select “Index in WebVTT Format (with parent/child hierarchy)” under the Index menu, [here](https://oralhistory.aviaryplatform.com/collections/1682/collection_resources/53215/index).**
 
 ![WebVTT in Aviary](https://github.com/cartograforce/tim/blob/master/public/assets/04_WebVTTIndex.png)
-
 _Index in WebVTT format for a conference session from the Oral History Association [2021 Annual Meeting](https://oralhistory.aviaryplatform.com/collection?)._
 
+WebVTT syntax for a hierarchical index of a OHA 2021 [conference session.](https://oralhistory.aviaryplatform.com/collections/1682/collection_resources/53215/index)
 ```
 WEBVTT
 
@@ -62,7 +62,6 @@ Doug Boyd: The Louie B. Nunn Center for Oral History; OHMS
 Roundtable Part 2: Evolution of your system and indexing methods
 00:39:05.002 --> 00:59:00.001
 ```
-_WebVTT syntax for a hierarchical index of a OHA 2021 [conference session.](https://oralhistory.aviaryplatform.com/collections/1682/collection_resources/53215/index)_
 
 ## TIM via command line 
 
