@@ -52,15 +52,16 @@ hh.mm.ss.sss --> hh.mm.ss.sss
 [Caption text] (primary description)
 
 [Caption # / label] (optional)
+...
 ```
 
-WebVTT as an Aviary index is interpreted slightly differently. It has the same general architecture as for subtitles, but text placed in the caption # / label position above the timecodes is reserved for each index point's "title"--effectively a required field for an Aviary index. Text below the timecodes for an Aviary index is secondary, and optional are for more detailed description.
+WebVTT as an Aviary index is interpreted slightly differently. It has the same general architecture as for subtitles, but text placed in the caption # / label position **above the timecodes is reserved for each index point's "title"**--effectively a required field for an Aviary index. Text below the timecodes for an Aviary index is secondary, an optional area for more detailed description.
  
 ```
 WebVTT
-(in Avairy)
+(in Aviary)
 
-[Title] (optional)
+[Title] (required)
 hh.mm.ss.sss --> hh.mm.ss.sss
 [Description] (secondary)
 ```
