@@ -69,7 +69,7 @@ WebVTT can be optimal for indexing long-form audio/video content that is not ora
 
 _Table: WebVTT syntax compared to OHMS.xml_
 
-| Indexing Metadata Parameter | WebVTT syntax | OHMS.xml fields |
+| Indexing Parameter | WebVTT syntax | OHMS.xml fields |
 |-- | -- | -- |
 |InPoint Timecode | hh.mm.ss.sss --> |time|
 |OutPoint Timecode | --> hh.mm.ss.sss |  |
@@ -83,7 +83,7 @@ _Table: WebVTT syntax compared to OHMS.xml_
 
 _Table: Mapping TIM markdown to WebVTT syntax._
 
-| Metadata Field | TIM Markdown Element | TIM Notes View Markdown Format | Comments <br/>```Markdown Syntax Example```|
+| Indexing Parameter | TIM Markdown Element | TIM Notes View Markdown Format | Comments <br/>```Markdown Syntax Example```|
 | ------------- | ------------- | ----------- | ----------- |
 |InPoint Timecode |Segment Break|Single timecode, on its own line, no space before or after| ```[00:03:33]``` |
 |OutPoint Timecode | (Next Segment Break) |     "     |     "     |
