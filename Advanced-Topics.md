@@ -68,6 +68,7 @@ WebVTT can be optimal for indexing long-form audio/video content that is not ora
 <html>
 <body>
 <!--StartFragment--><b style="font-weight:normal;" id="docs-internal-guid-19973c1f-7fff-3582-7c15-51f396530b05"><div dir="ltr" style="margin-left:0pt;" align="left">
+
 Indexing Metadata Parameter | WebVTT syntax | OHMS.xml fields
 -- | -- | --
 InPoint Timecode | hh.mm.ss.sss --> | <time>
@@ -79,6 +80,7 @@ Subjects |   | <subjects>
 Transcript excerpt |   | <partial_transcript>
 Location data |   | <gpspoints>
 Links |   | <hyperlinks>
+
 </div><br /></b><!--EndFragment-->
 </body>
 </html>
