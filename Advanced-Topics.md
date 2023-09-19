@@ -66,16 +66,6 @@ hh.mm.ss.sss --> hh.mm.ss.sss
 [Description] (secondary)
 ```
 
-
-```
-WebVTT
-
-[Caption # / label] (optional)
-hh.mm.ss.sss --> hh.mm.ss.sss
-[Caption text] (primary description)
-```
-
-
 WebVTT syntax for a hierarchical index of a OHA 2021 [conference session](https://oralhistory.aviaryplatform.com/collections/1682/collection_resources/53215/index) on indexing. Time ranges that overlap later time ranges display as a bold-type "parent" and an intented "child."
 
 
