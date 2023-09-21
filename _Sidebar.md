@@ -15,6 +15,11 @@
 ### [The TIM Workspace](https://github.com/cartograforce/tim/wiki/The-TIM-Workspace)
 
 ### [Building an OHMS or Aviary Index](https://github.com/cartograforce/tim/wiki/Building-an-OHMS-or-Aviary-Index)
+1. [The OHMS Metadata Model](https://github.com/cartograforce/tim/wiki/Building-an-OHMS-or-Aviary-Index#the-ohms-metadata-model)
+2. [Markdown for OHMS.xml Fields](https://github.com/cartograforce/tim/wiki/Building-an-OHMS-or-Aviary-Index#markdown-for-ohmsxml-fields)
+3. [Exporting to OHMS or Aviary via OHMS.xml](https://github.com/cartograforce/tim/wiki/Building-an-OHMS-or-Aviary-Index#exporting-to-ohms-or-aviary-via-ohmsxml)
+4. [Uploading OHMS.xml into Aviary](https://github.com/cartograforce/tim/wiki/Building-an-OHMS-or-Aviary-Index#uploading-ohmsxml-into-aviary)
+
 
 ### [Advanced Topics](https://github.com/cartograforce/tim/wiki/Advanced-Topics)
 1. [Settings](https://github.com/cartograforce/tim/wiki/Advanced-Topics#settings)
