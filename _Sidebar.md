@@ -4,8 +4,10 @@
 3. [Quick Start Instructions](https://github.com/cartograforce/tim/wiki#quick-start-instructions)
 
 ### [Overview](https://github.com/cartograforce/tim/wiki/Overview)
+* Coming soon
 
 ### [Modes of Working in TIM](https://github.com/cartograforce/tim/wiki/Modes-of-Working-in-TIM)
+* Coming soon
 
 ### [Creating and Managing TIM Projects](https://github.com/cartograforce/tim/wiki/Creating-and-managing-TIM-projects)
 1. [Starting in TIM](https://github.com/cartograforce/tim/wiki/Creating-and-managing-TIM-projects#starting-in-tim)
@@ -34,3 +36,4 @@
 4. [Structure of TIM's JSON File](https://github.com/cartograforce/tim/wiki/Advanced-Topics#structure-of-tims-json-file)
 
 ### [Future Expansion](https://github.com/cartograforce/tim/wiki/Future-Expansion)
+* Coming soon
