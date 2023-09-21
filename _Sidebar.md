@@ -1,5 +1,4 @@
 ### [Home](https://github.com/cartograforce/tim/wiki)
-
 1. [Introduction](https://github.com/cartograforce/tim/wiki#introduction)
 2. [About TIM and A/V media transcription and indexing](https://github.com/cartograforce/tim/wiki#about-tim-and-av-media-transcription-and-indexing)
 3. [Quick Start Instructions](https://github.com/cartograforce/tim/wiki#quick-start-instructions)
@@ -18,7 +17,6 @@
 ### [Building an OHMS or Aviary Index](https://github.com/cartograforce/tim/wiki/Building-an-OHMS-or-Aviary-Index)
 
 ### [Advanced Topics](https://github.com/cartograforce/tim/wiki/Advanced-Topics)
-
 1. [Settings](https://github.com/cartograforce/tim/wiki/Advanced-Topics#settings)
 2. [TIM via Command Line](https://github.com/cartograforce/tim/wiki/Advanced-Topics#tim-via-command-line)
 3. [Structure of TIM's JSON File](https://github.com/cartograforce/tim/wiki/Advanced-Topics#structure-of-tims-json-file)
