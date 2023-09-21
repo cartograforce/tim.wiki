@@ -13,6 +13,12 @@
 3. [Saving Your Work in TIM](https://github.com/cartograforce/tim/wiki/Creating-and-managing-TIM-projects#saving-your-work-in-tim)
 
 ### [The TIM Workspace](https://github.com/cartograforce/tim/wiki/The-TIM-Workspace)
+1. [Workspace Components](https://github.com/cartograforce/tim/wiki/The-TIM-Workspace#workspace-components)
+2. [The TIM Editor Workspace For Affiliating Text and Timecodes](https://github.com/cartograforce/tim/wiki/The-TIM-Workspace#the-tim-editor-workspace-for-affiliating-text-and-timecodes)
+3. [Keyboard Shortcuts for Media and Timecodes](https://github.com/cartograforce/tim/wiki/The-TIM-Workspace#keyboard-shortcuts-for-media-and-timecodes)
+4. [Timecodes](https://github.com/cartograforce/tim/wiki/The-TIM-Workspace#timecodes)
+5. [The Timeline](https://github.com/cartograforce/tim/wiki/The-TIM-Workspace#the-timeline)
+6. [Trascript Resources](https://github.com/cartograforce/tim/wiki/The-TIM-Workspace#transcript-resources)
 
 ### [Building an OHMS or Aviary Index](https://github.com/cartograforce/tim/wiki/Building-an-OHMS-or-Aviary-Index)
 1. [The OHMS Metadata Model](https://github.com/cartograforce/tim/wiki/Building-an-OHMS-or-Aviary-Index#the-ohms-metadata-model)
