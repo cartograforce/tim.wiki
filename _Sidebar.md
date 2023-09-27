@@ -10,7 +10,10 @@
 4. [Demonstration Video](https://github.com/cartograforce/tim/wiki/Overview#demonstration-video)
 
 ### [Modes of Working in TIM](https://github.com/cartograforce/tim/wiki/Modes-of-Working-in-TIM)
-* Coming soon
+1. [Building Timecode Linkage](https://github.com/cartograforce/tim/wiki/Modes-of-Working-in-TIM#building-timecode-linkage)
+2. [Markdown](https://github.com/cartograforce/tim/wiki/Modes-of-Working-in-TIM#markdown)
+3. [Workflow for an OHMS/Aviary Index](https://github.com/cartograforce/tim/wiki/Modes-of-Working-in-TIM#workflow-for-an-ohmsaviary-index)
+4. [TIM Beyond Oral History](https://github.com/cartograforce/tim/wiki/Modes-of-Working-in-TIM#tim-beyond-oral-history)
 
 ### [Creating and Managing TIM Projects](https://github.com/cartograforce/tim/wiki/Creating-and-managing-TIM-projects)
 1. [Creating and Managing TIM Projects](https://github.com/cartograforce/tim/wiki/Creating-and-managing-TIM-projects)
