@@ -6,7 +6,7 @@
 
 ## Markdown
 
-To mark up the different fields for recognition as OHMS.xml or WebVTT files, TIM indexers use [Markdown](https://www.markdownguide.org/getting-started/) language to establish the eventual metadata fields. As is generally the case with markdown, TIM’s markdown syntax is simple and does not require any significant programming knowledge or training to use. The specific syntax for marking down OHMS’ fields in TIM can be found [in the Markdown for OHMS.xml Fields](https://github.com/cartograforce/tim/wiki/Building-an-OHMS-or-Aviary-Index#markdown-for-ohmsxml-fields) page.
+To mark up the different fields for recognition as OHMS.xml or WebVTT files, TIM indexers use [Markdown](https://www.markdownguide.org/getting-started/) language to establish the eventual metadata fields. As is generally the case with markdown, TIM’s markdown syntax is simple and does not require any significant programming knowledge or training to use. The specific syntax for marking down OHMS’ fields in TIM can be found in the [Markdown for OHMS.xml Fields](https://github.com/cartograforce/tim/wiki/Building-an-OHMS-or-Aviary-Index#markdown-for-ohmsxml-fields) section.
 
 ## Workflow for an OHMS/Aviary index
 
