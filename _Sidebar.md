@@ -4,15 +4,19 @@
 3. [Quick Start Instructions](https://github.com/cartograforce/tim/wiki#quick-start-instructions)
 
 ### [Overview](https://github.com/cartograforce/tim/wiki/Overview)
-* Coming soon
+1. [Overview of TIM app](https://github.com/cartograforce/tim/wiki/Overview#overview-of-tim-app)
+2. [What Is Indexing?](https://github.com/cartograforce/tim/wiki/Overview#what-is-indexing)
+3. [Key Features]9https://github.com/cartograforce/tim/wiki/Overview#key-features)
+4. [Demonstration Video](https://github.com/cartograforce/tim/wiki/Overview#demonstration-video)
 
 ### [Modes of Working in TIM](https://github.com/cartograforce/tim/wiki/Modes-of-Working-in-TIM)
 * Coming soon
 
 ### [Creating and Managing TIM Projects](https://github.com/cartograforce/tim/wiki/Creating-and-managing-TIM-projects)
-1. [Starting in TIM](https://github.com/cartograforce/tim/wiki/Creating-and-managing-TIM-projects#starting-in-tim)
-2. [Load Video](https://github.com/cartograforce/tim/wiki/Creating-and-managing-TIM-projects#load-video)
-3. [Saving Your Work in TIM](https://github.com/cartograforce/tim/wiki/Creating-and-managing-TIM-projects#saving-your-work-in-tim)
+1. [Creating and Managing TIM Projects](https://github.com/cartograforce/tim/wiki/Creating-and-managing-TIM-projects)
+2. [Starting in TIM](https://github.com/cartograforce/tim/wiki/Creating-and-managing-TIM-projects#starting-in-tim)
+3. [Load Video](https://github.com/cartograforce/tim/wiki/Creating-and-managing-TIM-projects#load-video)
+4. [Saving Your Work in TIM](https://github.com/cartograforce/tim/wiki/Creating-and-managing-TIM-projects#saving-your-work-in-tim)
 
 ### [The TIM Workspace](https://github.com/cartograforce/tim/wiki/The-TIM-Workspace)
 1. [Workspace Components](https://github.com/cartograforce/tim/wiki/The-TIM-Workspace#workspace-components)
