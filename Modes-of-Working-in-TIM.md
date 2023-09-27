@@ -1,3 +1,21 @@
-### In progress, coming soon. 
+## Building timecode linkage
 
-In the meantime please see our [full user guide](https://github.com/cartograforce/tim/blob/master/TIM-User-Manual.md) for documentation. 
+* Users have the option to rely primarily on listening to map out a/v content. Simply start typing and add timecodes from scratch.
+* Users can copy/paste any and all text and timecode assets that may exist to help build the index.
+* Timecode-linked transcripts can be brought into a neighboring pane to navigate the media, or parts of it (with timecodes) can be copy/pasted as part of building an index.
+
+## Markdown
+
+To mark up the different fields for recognition as OHMS.xml or WebVTT files, TIM indexers use [Markdown](https://www.markdownguide.org/getting-started/) language to establish the eventual metadata fields. As is generally the case with markdown, TIM’s markdown syntax is simple and does not require any significant programming knowledge or training to use. The specific syntax for marking down OHMS’ fields in TIM can be found [in the Markdown for OHMS.xml Fields](https://github.com/cartograforce/tim/wiki/Building-an-OHMS-or-Aviary-Index#markdown-for-ohmsxml-fields) page.
+
+## Workflow for an OHMS/Aviary index
+
+TIM allows for an entire interview to be indexed **in non-linear** ways, including a “rough pass,” or iterative, approach. The equivalent tools in OHMS and Aviary have individual dialogues for each index point/timecode that make it cumbersome to build, rearrange, or edit across points in an index. In TIM, an indexer can comfortably establish timecodes/segments for an entire interview before refining and defining (through markdown) all the other metadata files (titles, synopses, keywords, notes/partial transcript). The TIM Editor concept allows for quick scrolling for easy access to all in-progress metadata.
+
+An exported “XML (OHMS)” file from TIM can be viewed on a custom web page or in a content management system (CMS) that incorporates an [OHMS Viewer](https://www.oralhistoryonline.org/). It can be viewed and edited in the [OHMS Application](https://www.oralhistoryonline.org/), a freely available repository environment for managing OHMS-style indexes. An OHMS.xml index can also be displayed in [Aviary](https://www.aviaryplatform.com/), a CMS that uses the same data structure used in OHMS, but displays the fields associated with each timecode in a different way.
+
+An index developed in TIM can also be viewed in a spreadsheet environment, via a .csv file.
+
+## TIM beyond oral history
+
+TIM has capabilities for indexing media beside oral history interviews. For example, TIM can function as a **free-form personal note taking tool** simply by saving and retrieving the JSON at the TIM project level. TIM can also be used to create timecoded transcripts, subtitle / closed caption files, or other custom **3-field indexes (timecode, title, description)**, by saving as VTT files. (WebVTT files, which are text-based, can also be generated from scratch or imported as text, and simply copy/pasted out of TIM for use elsewhere.)
