@@ -1,1 +1,1 @@
-### [Next: Overview](https://github.com/cartograforce/tim/wiki/Overview)
+### [Next: Overview of the TIM app](https://github.com/cartograforce/tim/wiki/Overview)
