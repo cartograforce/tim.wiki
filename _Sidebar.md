@@ -6,7 +6,7 @@
 ### [Overview](https://github.com/cartograforce/tim/wiki/Overview)
 1. [Overview of TIM app](https://github.com/cartograforce/tim/wiki/Overview#overview-of-tim-app)
 2. [What Is Indexing?](https://github.com/cartograforce/tim/wiki/Overview#what-is-indexing)
-3. [Key Features]9https://github.com/cartograforce/tim/wiki/Overview#key-features)
+3. [Key Features](https://github.com/cartograforce/tim/wiki/Overview#key-features)
 4. [Demonstration Video](https://github.com/cartograforce/tim/wiki/Overview#demonstration-video)
 
 ### [Modes of Working in TIM](https://github.com/cartograforce/tim/wiki/Modes-of-Working-in-TIM)
