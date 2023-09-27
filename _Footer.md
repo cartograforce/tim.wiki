@@ -1,2 +1,1 @@
-***
-#### [Next: Overview](https://github.com/cartograforce/tim/wiki/Overview)
+### [Next: Overview](https://github.com/cartograforce/tim/wiki/Overview)
