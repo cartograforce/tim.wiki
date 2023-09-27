@@ -24,7 +24,7 @@
 3. [Keyboard Shortcuts for Media and Timecodes](https://github.com/cartograforce/tim/wiki/The-TIM-Workspace#keyboard-shortcuts-for-media-and-timecodes)
 4. [Timecodes](https://github.com/cartograforce/tim/wiki/The-TIM-Workspace#timecodes)
 5. [The Timeline](https://github.com/cartograforce/tim/wiki/The-TIM-Workspace#the-timeline)
-6. [Trascript Resources](https://github.com/cartograforce/tim/wiki/The-TIM-Workspace#transcript-resources)
+6. [Transcript Resources](https://github.com/cartograforce/tim/wiki/The-TIM-Workspace#transcript-resources)
 
 ### [Building an OHMS or Aviary Index](https://github.com/cartograforce/tim/wiki/Building-an-OHMS-or-Aviary-Index)
 1. [The OHMS Metadata Model](https://github.com/cartograforce/tim/wiki/Building-an-OHMS-or-Aviary-Index#the-ohms-metadata-model)
