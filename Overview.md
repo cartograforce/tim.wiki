@@ -59,5 +59,3 @@ Index data can be sent to OHMS or Aviary as OHMS-formatted .xml files. Data can 
 ## Demonstration Video
 
 Zack Ellis of [TheirStory](https://theirstory.io) demonstrates TIM in a video he made, hosted by TheirStory on the Aviary platform. The video includes a timecode index for those who wish to read summaries of the themes in the video, and to browse the content non-linearly: [An introduction to TIM](https://theirstory.aviaryplatform.com/collections/926/collection_resources/32558/index).
-
-
