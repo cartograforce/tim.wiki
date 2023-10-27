@@ -2,7 +2,8 @@
 
 The **Timecode Indexing Module (TIM)** is a browser-based tool for creating, editing and formatting metadata for multimedia documents, specifically **text-and-timecode-based “indexes”** for oral histories and other long-form audio or video (a/v). TIM features a flexible workspace for editing text and timecode assets in the **production of indexes and synchronized transcripts**. Users can apply markdown language to populate timecode-level metadata for the OHMS.xml or WebVTT formats. A conceptual diagram of TIM’s general capabilities is given below. 
 
-![Conceptual Diagram](https://github.com/cartograforce/tim/blob/master/public/assets/TIMEditorOverview.png)
+![Conceptual Diagram](https://github.com/csauerwa/TIM-wiki-images/blob/4b927e8d28f3127a3a7772cf0d5fa439f5f6695d/TIM-Editor-Overview.png?raw=true)
+
 
 _Conceptual diagram of the Timecode Indexing Module (TIM)._
 
