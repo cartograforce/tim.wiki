@@ -14,7 +14,7 @@ TIM can also be used to refine [automatic speech recognition](https://en.wikiped
 
 The diagram below presents some different use case concepts for TIM and the major TIM functions pertaining to each. The “OHMS.xml indexers” use case is the primary scenario for which TIM was built, and the “ASR transcript editors” has been pursued by some users. The remaining two use cases are experimental scenarios for which informal examples exist. Deeper descriptions of these uses and additional use cases are discussed here.
 
-[![TIM use cases and functions](https://github.com/cartograforce/TIM-Wiki-images/blob/ab014585405ba4762bea83324b33e14a7a3ec8ac/TIM-Use-Cases-Diagram.png?raw=true)](https://github.com/cartograforce/TIM-Wiki-images/blob/ab014585405ba4762bea83324b33e14a7a3ec8ac/TIM-Use-Cases-Diagram.png?raw=true)
+[![TIM use cases and functions](https://github.com/cartograforce/TIM-Wiki-images/blob/fa8392267bab100c5ec8c519913537d87a3df262/TIM-Use-Cases-Diagram.png?raw=true)](https://github.com/cartograforce/TIM-Wiki-images/blob/fa8392267bab100c5ec8c519913537d87a3df262/TIM-Use-Cases-Diagram.png?raw=true)
 
 _TIM use cases and functions._
 
