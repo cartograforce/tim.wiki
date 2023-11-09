@@ -74,17 +74,17 @@ A TIM project that has been exported in XML of CSV format can be uploaded to OHM
 7. Look for the uploaded file in the list of **OHMS Records**
 
 
-## Uploading OHMS.xml into Aviary
+## Uploading OHMS.xml (or WebVTT) into Aviary
 
-An OHMS.xml or WebVTT file assembled, arranged, and exported from TIM can be brought into Aviary through the **Index** area of an Aviary media file.
+An OHMS.xml or WebVTT file assembled in TIM can be brought into Aviary through the **Index** area of an Aviary media file's landing page. As an alterative to other OHMS-based interfaces, Aviary provides a platform to manage files and display index fields in a timecode-linked multimedia environment. To import an OHMS index into Aviary, the user needs to have an Aviary paid account (trial periods are available) OR AN OHMS-Aviary account.
 
- landing page. The XML of VTT file from a file assembled, arranged, and exported from TIM. It is an option to bring the file into OHMS first for minor edits or to check the look of the index in that environment.
-
-1. To import an OHMS index into Aviary, the indexer needs to have an Aviary paid account (trial periods are available) and the media file being indexed must be imported into Aviary before and independently of the index. 
-2. Once the audio/video–called a “Resource” in Aviary–is in Aviary, an index from TIM can be added to the media. 
-3. For the “Resource” created, you must enter a project name. This will be the name that is now associated with this specific “Resource”. In addition, there are “Resource” description metadata fields (duration, publisher, agent, date, description, keywords) that are recommended to be filled out (view figure 1 of this section).
-4. The OHMS.xml can now be uploaded to this “Resource” by clicking the **Index** tab located on the right-hand panel. Within the Index content section, click on the vertical ellipsis icon to view a dropdown menu of index actions. Select the “Upload another index” option.
-5. An **Index Upload** panel will appear that allows you to browse your local computer to select the OHMS.xml, provide a title for the index selected and type a description about the index. Once these fields have been populated click the blue Upload Index button to complete the process of importing the OHMS.xml file.
+In Aviary:
+1. The media file being indexed must be imported into or already in Aviary as an Aviary “Resource in order to upload an index. 
+2. Aviary Resources can be organized in "Collections" and each resource has a "Description" landing page with optional metadata fields, including resource duration, publisher, agent, date, description, keywords. (See Figure below.)
+3. Click the **Index** tab located on the right-hand panel. Next to the "Indexes" dropdown menu, click on the vertical ellipsis icon to view a menu of index actions. Select the “Upload another index” option.
+5. An **Index Upload** dialogue will appear that allows you to browse your local computer to select OHMS.xml or WebVTT files.
+6. Users must provide a title for the index. **Titles cannot be changed unless the index is re-imported.** OPTIONAL: Type a description of the index. This text will appear at the top of the index in a small, bold font. (This text also cannot be changed unless the index is re-imported.)
+7. Once these fields have been populated click the blue Upload Index button to complete the process of importing.
 
 ![A typical Aviary resource with the loaded media file, project name, and resource description](https://user-images.githubusercontent.com/44659242/235052619-b0cb22f3-1f83-4a1d-8486-7eee2b6e6857.png)
 _A typical Aviary resource with the loaded media file, project name, and resource description._
