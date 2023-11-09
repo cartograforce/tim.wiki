@@ -66,7 +66,7 @@ hh.mm.ss.sss --> hh.mm.ss.sss
 [Description] (secondary)
 ```
 
-To **create a WebVTT hierarchical index in Aviary** like the example above, simply create time ranges for the "parents" that overlap subsequent time ranges. The top tier/parent entries will appear in Aviary in bold type without timecodes, and the second tier "children" appear indented with timecodes displayed. All entries are linked to the media timecodes, whether or not they display timecodes.
+To **create a WebVTT hierarchical index in Aviary** like the example above, simply create time ranges for the "parents" that overlap subsequent time ranges. The top-tier/parent entries will appear in Aviary in bold type without timecodes, and the second-tier "children" appear indented with timecodes displayed. All entries are linked to the media timecodes, whether or not they display timecodes.
 
 ```
 WEBVTT
@@ -96,7 +96,7 @@ Roundtable Part 2: Evolution of your system and indexing methods
 
 ### Why WebVTT?
 
-WebVTT can be optimal for indexing long-form audio/video content that is not oral history, and/or contains content that is otherwise not optimal for the OHMS.xml format. The OHMS.xml format has several fields available for indexing. WebVTT simplifies the options to include only two timecode fields and two descriptive fields for each index point. Web VTT also has the hierarchical display option in Aviary, shown above. 
+WebVTT can be optimal for indexing long-form audio/video content that is not oral history, and/or contains content that is otherwise not optimal for the OHMS.xml format. The OHMS.xml format has several fields available for indexing. WebVTT simplifies the options to include two timecode fields and two descriptive fields for each index point. Web VTT also has the hierarchical display option in Aviary, shown above. 
 
 _Table: WebVTT syntax compared to OHMS.xml_
 
