@@ -140,9 +140,7 @@ Install the following prerequisite on your computer.
 * [Node Package Manager](https://www.npmjs.com/) (Run version 16 of Node.js)
 * [Git](https://git-scm.com/)
 
-In your command line terminal, navigate to a preferred directory for the local installation of the TIM repository. ($ = command line in the current directory, # = comments)
-
-Command snippet: Commands for TIM installation
+In your command line terminal, navigate to a preferred directory for the local installation of the TIM repository. Use the following commands to install ($ = command line in the current directory, # = comments):
 
 ```
 # Clone the TIM repository
@@ -155,9 +153,7 @@ $ npm install--->
 
 ### Running the application
 
-Before proceeding make sure that you have followed the installation steps above.
-
-Command snippet: Command to run TIM application locally
+After following the installation steps above, use the following command to run TIM application locally:
 
 ```
 # Within the tim directory, start the application 
