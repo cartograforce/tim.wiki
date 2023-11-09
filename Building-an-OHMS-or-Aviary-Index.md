@@ -61,16 +61,15 @@ _Export menu panel in TIM._
 
 ## Uploading OHMS.xml or CSV into "OHMS in Aviary"
 
-See Aviary's User Guide for instructions using the new generation of OHMS (2023 and beyond): [OHMS in Aviary Documentation](https://coda.aviaryplatform.com/ohms-in-aviary-documentation-115)
+See Aviary's User Guide for instructions using the new generation of OHMS (post-2023): [OHMS in Aviary Documentation](https://coda.aviaryplatform.com/ohms-in-aviary-documentation-115)
 
-A TIM project that has been exported in XML of CSV format can be uploaded to OHMS by following these steps:
+A TIM project that exported as XML or CSV format can be uploaded to OHMS by following these steps:
 
 1. Log into your **Aviary** account
 2. Select **OHMS Studio** ("OHMS Records" will display at the top left)
-3. In the top right corner select "Add OHMS Record"
-4. Select "Import XML or CSV"
-5. Hit "Browse and upload XML or CSV files" 
-6. Navigate to the file to upload and select "Open" and then "Yes"
+3. In the top right corner click "Add OHMS Record" and select "Import XML or CSV"
+4. In the dialogue, hit "Browse and upload XML or CSV files" 
+6. Navigate to the desired file, select "Open" and then "Yes"
 7. Look for the uploaded file in the list of **OHMS Records**
 
 
