@@ -43,7 +43,7 @@ _Fields for an index marked down in TIM and migrated to an Aviary index display.
 
 ## The Preview Area
 
-**Marked down segments can be edited or filled in TIM’s “Preview” area, as long as the timecode field for each segment is already established in the Notes area (i.e., as Segment Break Timecodes ). Changes made to other fields in the Preview area will be reflected with updated markdown when returning to Notes view in the TIM editor. The Preview view is ideal for proofing index fields before exporting an index out of TIM as an OHMS.xml or .csv file.**
+The Preview area in TIM was designed to allow indexers working with markdown (in the Notes area) to **proof their collection of entries** before exporting out of TIM as an OHMS.xml or .csv file. However, once Segment Break Timecodes are established in Notes/markdown, the **Title, Synopsis, Keyword** and **Notes** fields are available in Preview to freely edit content that has already composed, or to fill these fields from scratch. Changes made to other fields in the Preview area will be reflected with updated markdown when returning to Notes view in the TIM editor.
 
 ![Preview view in the TIM Editor provides a WYSIWYG view and editor for the four fields available for each index point, associated with segment break timecodes established by markdown in the notes area](https://user-images.githubusercontent.com/44659242/231961514-74c4403b-c1e0-4b58-a040-4f25b18e23ba.png)
 _Preview view in the TIM Editor provides a WYSIWYG view and editor for the four fields available for each index point, associated with segment break timecodes established by markdown in the notes area._
