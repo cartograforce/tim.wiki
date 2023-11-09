@@ -76,7 +76,7 @@ A TIM project exported as XML or CSV format can be uploaded to OHMS by following
 
 ## Uploading OHMS.xml or WebVTT into Aviary
 
-Aviary provides a platform to manage collections of audio/video files and present timecode-linked multimedia indexes using the same data used in OHMS-based interfaces, but displayed slightly differently. An OHMS.xml or VTT file assembled in TIM can be brought into Aviary through the **Index** area/tab associated with Aviary Resources. To import into Aviary, the user needs to have an Aviary account (trial account, paid account, or OHMS account). **An Aviary “Resource" and associated media file must already be established in Aviary to upload an index.**
+Aviary provides a platform to manage collections of audio/video files and present timecode-linked multimedia indexes using the same data used in OHMS-based interfaces, but displayed slightly differently. An OHMS.xml or VTT file assembled in TIM can be brought into Aviary through the **Index** area/tab associated with Aviary Resources. To import into Aviary, the user needs to have an Aviary account (trial or paid account). **An Aviary “Resource" and associated media file must already be established in Aviary to upload an index.**
 
 Aviary Resources have "**Description**" landing pages with optional metadata fields, including resource duration, publisher, agent, date, description, keywords. (See Figure below.)
 
@@ -97,6 +97,7 @@ _The dropdown menu under the **Index** tab provides index action options such as
 ![form allows index files to be uploaded to an Aviary resource](https://user-images.githubusercontent.com/44659242/235052790-4feed780-2de1-4ffb-b126-cb237a76e68a.png)
 _This form is for entering a title for the index (required) and providing an optional description before uploading to an Aviary resource._
 
-# Notes on Indexing methods, processes, styles, techniques
+# Notes on indexing methods, processes, styles, techniques, etc.
+
 
 Creating indexes for audio/video content is a fairly open-ended process, and different entities have taken different approaches. Methods for indexing have a general similarity in form, but also tend to be tied to a specific time, place, entity, project, etc. Different indexing approaches for [Oral History Indexing] over the past 20+ years also show this pattern of adaptation to unique contexts. One system, the Oral History Metadata Synchronizer (OHMS) has been adopted widely because it provides a pathway to a cost-effective and replicable delivery system for access through timecode transcript and indexing. OHMS continues to be a free and open source system and is now housed within Aviary, another system that facilitates timecoded transcripts and indexing
