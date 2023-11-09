@@ -21,7 +21,7 @@ When this setting is checked, using the timecode shortcut keystroke will generat
 
 **"Skip forward and back increments (seconds)"**
 
-The number entered will be the interval (in seconds) by which the media file will jump forward or backward when using the ctrl + [ and ctrl + ] keystrokes for navigation along the playbar/timeline.  
+The number entered will be the interval (in seconds) by which the media file will jump forward or backward when using the ` ctrl + [ ` and ` ctrl + ] `keystrokes for navigation along the playbar/timeline.  
 
 **"Interval between timecodes upon multi-timecode insertion (seconds)"**
 
