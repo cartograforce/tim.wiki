@@ -25,7 +25,7 @@ The number entered will be the interval (in seconds) by which the media file wil
 
 **"Interval between timecodes upon multi-timecode insertion (seconds)"**
 
-The number entered will be the interval '(in seconds)' between timecodes when using the multi-timecode feature, i.e., generating 4 nearby timecodes by pressing `  ctrl + shift + j `. 
+The number entered will be the interval (in seconds) between timecodes when using the multi-timecode feature, i.e., generating 4 nearby timecodes by pressing ` ctrl + shift + j `. 
 
 ## Creating and editing WebVTT files
 
