@@ -12,7 +12,7 @@ TIM can be used to populate up to 5 of the above OHMS.xml fields in its editing 
 4. **Keywords:** Simple terms or phrases that summarize or represent the segment.
 5. **Partial Transcript:** An *optional* field used by convention in **OHMS-style indexing** to transcribe the first few words of a segment for identification/confirmation purposes. This field can also be used for full-segment transcripts, or any form of text or notes helpful to the indexing process.
 
-TIM can create its own OHMS.xml with OHMS metadata, which can then be moved to environments capable of editing or displaying an OHMS index. Such environments include the OHMS Studio found in Aviary, Aviary's own on-board index display platform (a paid service), or on any instance of an OHMS Viewer, whether stand alone or as part of an extension module to content management systems like CONTENTdm and Omeka. In OHMS Studio/Aviary, files can be brought in for viewing, for adding or editing metadata, or for proofing an index created in TIM. OHMS.xml files can also be edited as straight XML format editable in text files.
+TIM can create its own OHMS.xml with OHMS metadata, which can then be moved to environments capable of editing or displaying an OHMS index. Such environments include the OHMS Studio found in Aviary, Aviary's own on-board index display platform (a paid service), or on any instance of an OHMS Viewer, whether stand alone or as part of an extension module to content management systems like CONTENTdm and Omeka. In OHMS Studio/Aviary, files can be brought in for viewing, for adding or editing metadata, or for proofing an index created in TIM. OHMS.xml files can also be edited as straight XML, a format editable as a text file.
 
 ## Markdown for OHMS.xml fields
 
