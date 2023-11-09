@@ -135,7 +135,7 @@ _Table: Mapping TIM markdown to WebVTT syntax._
 ### Local Installation 
 You can clone a copy of TIM and install and run it locally on a PC or mac using the following tools and instructions through the command line. (PC: run > cmd; Mac: via Terminal app)
 
-Install the following prerequisite on your computer. 
+Install the following on your computer. 
 
 * [Node Package Manager](https://www.npmjs.com/) (Run version 16 of Node.js)
 * [Git](https://git-scm.com/)
