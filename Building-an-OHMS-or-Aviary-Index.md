@@ -61,7 +61,7 @@ _Export menu panel in TIM._
 
 ## Uploading OHMS.xml or CSV into "OHMS in Aviary"
 
-See Aviary's User Guide for instructions using the new generation of OHMS: [OHMS in Aviary Documentation](https://coda.aviaryplatform.com/ohms-in-aviary-documentation-115)
+See Aviary's User Guide for instructions using the new generation of OHMS (2023 and beyond): [OHMS in Aviary Documentation](https://coda.aviaryplatform.com/ohms-in-aviary-documentation-115)
 
 A TIM project that has been exported in XML of CSV format can be uploaded to OHMS by following these steps:
 
