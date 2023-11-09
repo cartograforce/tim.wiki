@@ -50,11 +50,12 @@ _Preview view in the TIM Editor provides a WYSIWYG view and editor for the four 
 
 ## Exporting to OHMS or Aviary via OHMS.xml or CSV
 
-Text constructed with [markdown](#markdown-for-ohmsxml-fields) for an index in TIM editor notes can be exported as OHMS.xml or CSV by following these steps:
-1. Prepare marked-down text in TIM editor notes (click the “**Preview**” button to check the populated fields of the index).
+TIM editor notes that are marked down can be exported as OHMS.xml or CSV by following these steps:
+
+1. Prepare marked-down text in TIM editor notes (click the “**Preview**” button to check the fields of the index that have been populated).
 2. Press on the **export icon** located at the top right corner of the page.
-3. Click on the “**Choose Format**” dropdown menu and select **XML (OHMS)** or **CSV**
-4. To download to your local computer, click on the blue “**Export**” button
+3. Click on the “**Choose Format**” dropdown menu and select **XML (OHMS)**, **CSV**, or **VTT**.
+4. To download to your local computer by clicking on the blue “**Export**” button
 
 ![Export menu panel in TIM](https://user-images.githubusercontent.com/44659242/235052220-6a0e094f-b90d-430d-9aa8-6dd93d6a4755.png)
 _Export menu panel in TIM._
