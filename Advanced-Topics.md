@@ -1,5 +1,5 @@
 ## Settings  
-''The default'' Settings for TIM are shown in the figure below. All selections pertain to a particular browser application (e.g., Chrome, Firefox, etc.) and persist and between different sessions and tabs in that browser.
+The default Settings for TIM are shown in the figure below. All selections pertain to a particular browser application (e.g., Chrome, Firefox, etc.) and persist and between different sessions and tabs in that browser.
 
 ![Settings screen shot](https://user-images.githubusercontent.com/44659242/235053047-cd044f7a-faa7-4172-8239-a581827e5d88.png)
 
