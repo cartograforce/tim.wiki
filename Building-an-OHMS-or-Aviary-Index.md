@@ -96,3 +96,7 @@ _The dropdown menu under the **Index** tab provides index action options such as
 
 ![form allows index files to be uploaded to an Aviary resource](https://user-images.githubusercontent.com/44659242/235052790-4feed780-2de1-4ffb-b126-cb237a76e68a.png)
 _This form is for entering a title for the index (required) and providing an optional description before uploading to an Aviary resource._
+
+# Notes on Indexing processes
+
+Creating indexes for audio/video content is a fairly open-ended process, and different entities have taken different approaches. Methods for indexing have a general similarity in form, but also tend to be tied to a specific time, place, entity, project, etc. Different indexing approaches for [Oral History Indexing] over the past 20+ years also show this pattern of adaptation to unique contexts. One system, the Oral History Metadata Synchronizer (OHMS) has been adopted widely because it provides a pathway to a cost-effective and replicable delivery system for access through timecode transcript and indexing. OHMS continues to be a free and open source system and is now housed within Aviary, another system that facilitates timecoded transcripts and indexing
