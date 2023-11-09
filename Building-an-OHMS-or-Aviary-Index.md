@@ -2,7 +2,7 @@
 
 The [Oral History Media Synchronizer](https://www.oralhistoryonline.org/) (OHMS) is a web-based application for oral history archival management and features capabilities for multimedia display of synchronized transcripts and timecode indexes. OHMS operates around a particular metadata scheme (OHMS.xsd) and associated xml files (referred to as “OHMS.xml”) for storing and transferring all interview metadata. Instructions for creating a synchronized transcript in OHMS can be found in OHMS documentation at [oralhistoryonline.org](http://oralhistoryonline.org).
 
-The **OHMS indexing module** allows users to index interviews one timecode entry at a time, and add 7-10 fields of metadata to each time point. Required fields include only establishing a **Timestamp** and composing a **Segment Title**. Additional fields, **Partial Transcript, Keywords, Subjects, Segment Synopsis** are commonly used, and **GPS** and **Hyperlink** data can also be added (3 and 5 fields, respectively).
+The **OHMS indexing module** allows users to index interviews one timecode entry at a time, and add 7-10 fields of metadata to each time point. Required fields include only establishing a **Timestamp** and composing a **Segment Title**. Additional fields, **Partial Transcript, Keywords, Subjects, Segment Synopsis** are commonly used, and **GPS** and **Hyperlink** data can also be added.
 
 TIM can be used to populate up to 5 of the above fields in its editing environment including:
 
