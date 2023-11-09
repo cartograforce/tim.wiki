@@ -76,7 +76,9 @@ A TIM project that has been exported in XML of CSV format can be uploaded to OHM
 
 ## Uploading OHMS.xml into Aviary
 
-An OHMS.xml can be brought directly into Aviary from a file assembled, arranged, and exported from TIM. It is an option to bring the file into OHMS first for minor edits or to check the look of the index in that environment.
+An OHMS.xml or WebVTT file assembled, arranged, and exported from TIM can be brought into Aviary through the **Index** area of an Aviary media file.
+
+ landing page. The XML of VTT file from a file assembled, arranged, and exported from TIM. It is an option to bring the file into OHMS first for minor edits or to check the look of the index in that environment.
 
 1. To import an OHMS index into Aviary, the indexer needs to have an Aviary paid account (trial periods are available) and the media file being indexed must be imported into Aviary before and independently of the index. 
 2. Once the audio/video–called a “Resource” in Aviary–is in Aviary, an index from TIM can be added to the media. 
