@@ -41,7 +41,7 @@ _Fields for an index marked down in TIM and migrated to an OHMS index display._
 ![Fields for an index marked down in TIM and migrated to an Aviary index display](https://user-images.githubusercontent.com/44659242/231952294-8ded37f3-0364-455a-9249-5b843da37ac3.png)
 _Fields for an index marked down in TIM and migrated to an Aviary index display._
 
-The marked down segments can also be edited or filled in TIM’s “Preview” area, as long as the timecode field for each segment is established in the Notes area (i.e., as Segment Break Timecodes ). Changes made to other fields in the Preview area will be reflected with updated markdown when returning to Notes view in the TIM editor. The Preview view is ideal for proofing index fields before exporting an index out of TIM as an OHMS.xml or .csv file.
+**Marked down segments can be edited or filled in TIM’s “Preview” area, as long as the timecode field for each segment is already established in the Notes area (i.e., as Segment Break Timecodes ). Changes made to other fields in the Preview area will be reflected with updated markdown when returning to Notes view in the TIM editor. The Preview view is ideal for proofing index fields before exporting an index out of TIM as an OHMS.xml or .csv file.**
 
 ![Preview view in the TIM Editor provides a WYSIWYG view and editor for the four fields available for each index point, associated with segment break timecodes established by markdown in the notes area](https://user-images.githubusercontent.com/44659242/231961514-74c4403b-c1e0-4b58-a040-4f25b18e23ba.png)
 _Preview view in the TIM Editor provides a WYSIWYG view and editor for the four fields available for each index point, associated with segment break timecodes established by markdown in the notes area._
