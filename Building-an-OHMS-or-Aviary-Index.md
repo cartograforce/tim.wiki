@@ -22,9 +22,9 @@ The markdown syntax for 4 OHMS.xml fields includes:
 
 1. **Segment Break Timecode:**  Isolate a **timecode on its own line** with no space before or after. It will appear enlarged and in bold.
 2. **Title:** **Add a hashtag character “#”** at the beginning of a line. All the words entered after the hashtag on that line will be used as the title of the segment.
-3. **Synopsis:** Add **the right arrow character, “>”,** at the beginning of a line or paragraph. All the words entered after a right arrow before the next hard carriage return will be used as the synopsis of the segment.
+3. **Synopsis:** Add **the right arrow character, “>”,** at the beginning of a line or paragraph. All the words entered after a right arrow before the next hard carriage return will be used as the synopsis of the segment. A new > starts a new paragraph. 
 4. **Keywords:** **Enclose** a keyword or list of keywords **with two asterisks, \*\*.**
-5. **Partial Transcript:** Any text **not** marked down in the TIM editor is assigned by default to appear in the <u>Partial Transcript</u> field, viewable in the Preview option. If the appropriate option is checked in TIM settings, text that is not marked down on *any line or lines anywhere in between two Segment Break Timecodes* will be labeled and displayed as “Partial Transcript” for that timecode in OHMS or Aviary. In OHMS, **Partial Transcript** data, if available, appears before the Segment Synopsis, in Aviary after.
+5. **Partial Transcript:** Any text **not** marked down in the TIM editor is assigned by default to appear in the <u>Partial Transcript</u> field, viewable in the Preview option. If the appropriate option is checked in TIM settings, text that is not marked down on *any line or lines anywhere in between two Segment Break Timecodes* will be labeled and displayed as “Partial Transcript” for that timecode in OHMS or Aviary. (In OHMS, **Partial Transcript** data, if available, is displayed before the Segment Synopsis, in Aviary after.)
 
 To use the same no-markdown “partial transcript” field as general notes, export the work as a CSV file instead of an XML (OHMS).
 
