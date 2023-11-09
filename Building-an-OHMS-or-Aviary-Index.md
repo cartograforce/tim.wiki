@@ -86,11 +86,11 @@ In Aviary:
 6. Users must provide a title for the index. **Titles cannot be changed unless the index is re-imported.** OPTIONAL: Type a description of the index. This text will appear at the top of the index in a small, bold font. (This text also cannot be changed unless the index is re-imported.)
 7. Once these fields have been populated click the blue Upload Index button to complete the process of importing.
 
-![A typical Aviary resource with the loaded media file, project name, and resource description](https://user-images.githubusercontent.com/44659242/235052619-b0cb22f3-1f83-4a1d-8486-7eee2b6e6857.png)
-_A typical Aviary resource with the loaded media file, project name, and resource description._
+![A typical Aviary resource with the loaded media file, resource title, and resource description](https://user-images.githubusercontent.com/44659242/235052619-b0cb22f3-1f83-4a1d-8486-7eee2b6e6857.png)
+_A typical Aviary **Resource** with the loaded media file, resource title, and resource description._
 
 ![The dropdown menu in the Aviary resource index tab](https://user-images.githubusercontent.com/44659242/235052726-ed863ac7-0527-4ffc-a204-c2d9bdffb794.png)
-_The dropdown menu in the Aviary resource index tab provides index action options such as upload, create, delete, and so on._
+_The dropdown menu under the **Index** tab provides index action options such as upload, create, delete, etc._
 
 ![form allows index files to be uploaded to an Aviary resource](https://user-images.githubusercontent.com/44659242/235052790-4feed780-2de1-4ffb-b126-cb237a76e68a.png)
-_This form allows index files to be uploaded to an Aviary resource by selecting the file on the local device, entering a title for the index, and providing a small description._
+_This form is for entering a title for the index (required) and providing an optional description before uploading to an Aviary resource._
