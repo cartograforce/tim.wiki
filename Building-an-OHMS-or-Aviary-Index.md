@@ -16,7 +16,7 @@ TIM can create its own OHMS.xml with OHMS metadata, which can then be moved to e
 
 ## Markdown for OHMS.xml fields
 
-TIM uses [markdown](https://www.markdownguide.org/getting-started/) language to establish the eventual metadata fields for an index. TIM’s markdown syntax is simple and does not require any programming knowledge or special training to use. Using markdown is akin to formatting elements of a Word document, like headings, figure labels or for emphasizing text in bold or italics. Markdown can be applied manually by an indexer in the TIM editor “Notes” area. See the screenshot of [Workspace components](#Workspace Components) above.
+TIM uses [markdown](https://www.markdownguide.org/getting-started/) language to establish the eventual metadata fields for an index. TIM’s markdown syntax is simple and does not require any programming knowledge or special training to use. Using markdown is akin to formatting elements of a Word document, like headings, figure labels or for emphasizing text in bold or italics. Markdown can be applied manually by an indexer in the TIM editor “Notes” area. See the screenshot of [Workspace components](https://github.com/cartograforce/tim/The-TIM-Workspace#Workspace-components) above.
 
 The markdown syntax for 4 OHMS.xml fields includes:
 
