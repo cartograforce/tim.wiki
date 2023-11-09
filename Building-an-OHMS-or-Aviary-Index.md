@@ -48,35 +48,28 @@ The **Preview** area in TIM was designed to allow indexers working with markdown
 ![Preview view in the TIM Editor provides a WYSIWYG view and editor for the four fields available for each index point, associated with segment break timecodes established by markdown in the notes area](https://user-images.githubusercontent.com/44659242/231961514-74c4403b-c1e0-4b58-a040-4f25b18e23ba.png)
 _Preview view in the TIM Editor provides a WYSIWYG view and editor for the four fields available for each index point, associated with segment break timecodes established by markdown in the notes area._
 
-## Exporting to OHMS or Aviary via OHMS.xml
+## Exporting to OHMS or Aviary via OHMS.xml or CSV
 
-Text constructed with [markdown](#markdown-for-ohmsxml-fields) for an index in TIM editor notes can be exported as OHMS.xml by following these steps:
+Text constructed with [markdown](#markdown-for-ohmsxml-fields) for an index in TIM editor notes can be exported as OHMS.xml or CSV by following these steps:
 1. Prepare marked-down text in TIM editor notes (click the “**Preview**” button to check the populated fields of the index).
 2. Press on the **export icon** located at the top right corner of the page.
-3. Click on the “**Choose Format**” dropdown menu and select **XML (OHMS)**
-4. To download the OHMS.xml file to your local computer, click on the blue “**Export**” button
+3. Click on the “**Choose Format**” dropdown menu and select **XML (OHMS)** of **CSV**
+4. To download to your local computer, click on the blue “**Export**” button
 
 ![Export menu panel in TIM](https://user-images.githubusercontent.com/44659242/235052220-6a0e094f-b90d-430d-9aa8-6dd93d6a4755.png)
 _Export menu panel in TIM._
 
-## Uploading OHMS.xml into "OHMS in Aviary"
+## Uploading OHMS.xml or CSV into "OHMS in Aviary"
 
-See the manual for the new generation of OHMS in the Aviary User Guide: [OHMS in Aviary Documentation](https://coda.aviaryplatform.com/ohms-in-aviary-documentation-115)
+See Aviary's User Guide for instructions using new generation of OHMS: [OHMS in Aviary Documentation](https://coda.aviaryplatform.com/ohms-in-aviary-documentation-115)
 
-A TIM project that has been [exported to OHMS or Aviary](#exporting-to-ohms-or-aviary-via-ohmsxml) in XML format can be uploaded to OHMS by following these steps:
+A TIM project that has been [exported to OHMS or Aviary](#exporting-to-ohms-or-aviary-via-ohmsxml) in XML of CSV format can be uploaded to OHMS by following these steps:
 
 1. Log into your Aviary account
-2. Select "OHMS Studio" (OHMS Records will display)
+2. Select "OHMS Studio" ("OHMS Records" will display)
 3. In the top right corner select "Add OHMS Record"
 4. Select "Import XML or CSV"
 5. Press the **Save** button
-
-The figure below highlights steps 2, 3, and 5 on OHMS Import page
-
-![Import Interviews page in OHMS that allows OHMS users to import XML-indexed files](https://user-images.githubusercontent.com/44659242/235052418-7b8b2ca8-7be5-4ea8-99c1-fb02dde08bb8.png)
-_Import Interviews page in OHMS that allows OHMS users to import XML-indexed files._
-
-Your imported XML-indexed project file will appear under the **INTERVIEWS** tab in your OHMS repository
 
 ## Uploading OHMS.xml into Aviary
 
