@@ -59,14 +59,16 @@ Text constructed with [markdown](#markdown-for-ohmsxml-fields) for an index in T
 ![Export menu panel in TIM](https://user-images.githubusercontent.com/44659242/235052220-6a0e094f-b90d-430d-9aa8-6dd93d6a4755.png)
 _Export menu panel in TIM._
 
-## Uploading OHMS.xml into OHMS
+## Uploading OHMS.xml into "OHMS in Aviary"
 
-A TIM project that has been exported in XML format (read [Exporting to OHMS or Aviary](#exporting-to-ohms-or-aviary-via-ohmsxml) to learn how) can be uploaded to OHMS by following these steps:
+See the manual for the new generation of OHMS in the Aviary User Guide: [OHMS in Aviary Documentation](https://coda.aviaryplatform.com/ohms-in-aviary-documentation-115)
 
-1. Visit [OHMS website](https://ohms.uky.edu/) and log into your account
-2. Select the **IMPORT** tab on the top navigation bar
-3. Click the **Choose File** button
-4. Upload the XML file that was exported from TIM
+A TIM project that has been [exported to OHMS or Aviary](#exporting-to-ohms-or-aviary-via-ohmsxml) in XML format can be uploaded to OHMS by following these steps:
+
+1. Log into your Aviary account
+2. Select "OHMS Studio" (OHMS Records will display)
+3. In the top right corner select "Add OHMS Record"
+4. Select "Import XML or CSV"
 5. Press the **Save** button
 
 The figure below highlights steps 2, 3, and 5 on OHMS Import page
