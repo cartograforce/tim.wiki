@@ -4,13 +4,13 @@ The [Oral History Media Synchronizer](https://www.oralhistoryonline.org/) (OHMS)
 
 The **OHMS indexing module** allows users to index interviews one timecode entry at a time, and add 7-10 fields of metadata to each time point. Required fields include only establishing a **Timestamp** and composing a **Segment Title**. Additional fields, **Partial Transcript, Keywords, Subjects, Segment Synopsis** are commonly used, and **GPS** and **Hyperlink** data can also be added.
 
-TIM can be used to populate up to 5 of the above fields in its editing environment including:
+TIM can be used to populate up to 5 of the above OHMS.xml fields in its editing environment including:
 
 1. **Timecode:** Establishes the beginning point of the segment.
 2. **Title:** Short characterization of the indexed segment.
 3. **Synopsis:** Space for an annotation, description, summary, etc. of the segment.
 4. **Keywords:** Simple terms or phrases that summarize or represent the segment.
-5. **Partial Transcript:** An *optional* field used in **OHMS-style indexing**, to transcribe the first few words of a segment for identification/confirmation purposes. This field can also be used for full-segment transcripts, or any form of text or notes helpful to the indexing process.
+5. **Partial Transcript:** An *optional* field used by convention in **OHMS-style indexing** to transcribe the first few words of a segment for identification/confirmation purposes. This field can also be used for full-segment transcripts, or any form of text or notes helpful to the indexing process.
 
 To populate fields in OHMS display environments, TIM can create its own OHMS.xml with OHMS metadata, and move it to environments capable of displaying an OHMS index. Files can be brought into the OHMS editor for viewing, for adding or editing metadata, or for proofing an index created in TIM. Other viewing options include the OHMS Viewer, which can be set up for an individual interview on a server or be added via extension modules to content management systems like CONTENTdm and Omeka. OHMS.xml indexes created or edited anywhere can be viewed in the Aviary content management platform (a paid service).
 
