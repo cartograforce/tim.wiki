@@ -66,7 +66,7 @@ hh.mm.ss.sss --> hh.mm.ss.sss
 [Description] (secondary)
 ```
 
-To **create a WebVTT hierarchical index in Aviary** like the example above for an OHA 2021 [conference session](https://oralhistory.aviaryplatform.com/collections/1682/collection_resources/53215/index), simply create time ranges for the "parents" (which will appear in bold type without timecodes) that overlap subsequent time ranges. Those second tier entries will appear as "children," indented with timecodes displayed. (All entries are linked to the media timecodes, whether or not they display timecodes.)
+To **create a WebVTT hierarchical index in Aviary** like the example above, simply create time ranges for the "parents" (which will appear in Aviary in bold type without timecodes) that overlap subsequent time ranges. Those second tier entries will appear as "children," indented with timecodes displayed. All entries are linked to the media timecodes, whether or not they display timecodes.
 
 ```
 WEBVTT
