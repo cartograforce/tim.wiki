@@ -48,14 +48,14 @@ The **Preview** area in TIM was designed to allow indexers working with markdown
 ![Preview view in the TIM Editor provides a WYSIWYG view and editor for the four fields available for each index point, associated with segment break timecodes established by markdown in the notes area](https://user-images.githubusercontent.com/44659242/231961514-74c4403b-c1e0-4b58-a040-4f25b18e23ba.png)
 _Preview view in the TIM Editor provides a WYSIWYG view and editor for the four fields available for each index point, associated with segment break timecodes established by markdown in the notes area._
 
-## Exporting to OHMS or Aviary via OHMS.xml or CSV
+## Exporting to OHMS or Aviary via OHMS.xml, CSV, or VTT
 
-TIM editor notes that are marked down can be exported as OHMS.xml or CSV by following these steps:
+TIM editor notes that are marked down can be exported by following these steps:
 
-1. Prepare marked-down text in TIM editor notes (click the “**Preview**” button to check the fields of the index that have been populated).
-2. Press on the **export icon** located at the top right corner of the page.
-3. Click on the “**Choose Format**” dropdown menu and select **XML (OHMS)**, **CSV**, or **VTT**.
-4. To download to your local computer by clicking on the blue “**Export**” button
+1. Prepare marked-down text in TIM editor notes (enter **Preview** mode to review all fields that have been populated).
+2. Press on the **export icon** located at the top right corner of the page (see Figure below).
+3. Click on the “**Choose Format**” dropdown menu and select the desired format.
+4. Click on the blue “**Export**” button to download to your local computer.
 
 ![Export menu panel in TIM](https://user-images.githubusercontent.com/44659242/235052220-6a0e094f-b90d-430d-9aa8-6dd93d6a4755.png)
 _Export menu panel in TIM._
