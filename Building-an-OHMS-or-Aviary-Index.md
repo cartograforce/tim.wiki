@@ -76,7 +76,7 @@ A TIM project exported as XML or CSV format can be uploaded to OHMS by following
 
 ## Uploading OHMS.xml or WebVTT into Aviary
 
-An OHMS.xml or VTT file assembled in TIM can be brought into Aviary through the **Index** area of any Aviary media file. Aviary provides a platform to manage collections of audio/video files and present timecode-linked multimedia indexes using the same data used in OHMS-based interfaces, but displayed slightly differently. To import an OHMS index into Aviary, the user needs to have an Aviary account (trial account, paid account, or OHMS account). **An Aviary “Resource" and associated media file must already be established in Aviary to upload an index.**
+An OHMS.xml or VTT file assembled in TIM can be brought into Aviary through the **Index** area of any Aviary media file. Aviary provides a platform to manage collections of audio/video files and present timecode-linked multimedia indexes using the same data used in OHMS-based interfaces, but displayed slightly differently. An OHMS.xml or VTT file assembled in TIM can be brought into Aviary through the **Index** area of any Aviary media file. To import into Aviary, the user needs to have an Aviary account (trial account, paid account, or OHMS account). **An Aviary “Resource" and associated media file must already be established in Aviary to upload an index.**
 
 Aviary Resources have "**Description**" landing pages with optional metadata fields, including resource duration, publisher, agent, date, description, keywords. (See Figure below.)
 
