@@ -1,5 +1,5 @@
 ## Settings  
-The default Settings for TIM are shown in the figure below. All selections pertain to a particular browser application (e.g., Chrome, Firefox, etc.) and persist and between sessions/tabs.
+The default Settings for TIM are shown in the figure below. All selections pertain to a particular browser application (e.g., Chrome, Firefox, etc.) and persist and between different sessions and tabs in that browser.
 
 ![Settings screen shot](https://user-images.githubusercontent.com/44659242/235053047-cd044f7a-faa7-4172-8239-a581827e5d88.png)
 
@@ -8,12 +8,12 @@ _The default setting on the Settings menu panel in TIM_
 
 **"Add timecode when copying transcript to Notes"**
 
-When this setting is checked, text from the transcript panel that is copy/pasted to the TIM Editor “Notes” area will include the starting timecode associated with the text and appear as a general timecode. When the box is unchecked, only the text will be pasted. Note: Text must be in acceptable transcript formats such as WebVTT or SRT with timecodes included. 
+When this setting is checked, text copied from the transcript panel that is pasted to the TIM Editor “Notes” area will include the starting timecode associated with the text and appear as a general timecode. When the box is unchecked, only the text will be pasted. Note: Text must be in acceptable transcript formats such as WebVTT or SRT with timecodes included. 
 
 
 **"Export Notes as Partial Transcript in OHMS XML"**
 
-Any text between segment break timecodes that is not marked down will appear in TIM’s Preview tab in a field labeled Notes. When this setting is checked, Notes field contents will be assigned to the corresponding Partial Transcript field when exported as OHMS.xml. When unchecked, no data will appear in OHMS.xml Partial Transcript fields. Whether checked or unchecked, Notes field contents will appear in a column/field called “Notes” when exported to a CSV file.
+Any text between segment break timecodes (displayed in black, larger bold font) that is not marked down will appear in TIM’s Preview tab in a field labeled "Notes." When this setting is checked and when exporting to OHMS.xml, Notes field contents will be assigned to the corresponding "Partial Transcript" field in OHMS.xml. When unchecked, no data will appear in OHMS.xml Partial Transcript fields. Whether checked or unchecked, Notes field contents will appear in a column/field called “Notes” when exported to a CSV file.
 
 **"Add sub-second timecodes"**
 
@@ -25,7 +25,7 @@ The number entered will be the interval (in seconds) by which the media file wil
 
 **"Interval between timecodes upon multi-timecode insertion (seconds)"**
 
-The number entered will be the interval (in seconds) between timecodes when using the multi-timecode feature, i.e., generating 2 nearby timecodes by pressing ctrl + shift + j. 
+The number entered will be the interval (in seconds) between timecodes when using the multi-timecode feature, i.e., generating 4 nearby timecodes by pressing ctrl + shift + j. 
 
 ## Creating and editing WebVTT files
 
