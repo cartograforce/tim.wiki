@@ -55,7 +55,7 @@ hh.mm.ss.sss --> hh.mm.ss.sss
 ...
 ```
 
-WebVTT as an Aviary index is interpreted slightly differently. It has the same general architecture as for subtitles, but text placed in the "caption # / label" position above the timecodes is reserved for each index point's **title**--effectively a required field for an Aviary index. Text below the timecodes for an Aviary index is secondary, an optional area for more detailed description.
+The WebVTT "caption" fields are used differently when displayed as an Aviary index. Entries use the same general architecture as for subtitles, but text placed in the "caption # / label" position above the timecodes is essentially a required field, used for each index point's **title**. Text below the timecodes for an Aviary index is secondary, an optional area for more detailed description.
  
 ```
 WebVTT
@@ -66,7 +66,7 @@ hh.mm.ss.sss --> hh.mm.ss.sss
 [Description] (secondary)
 ```
 
-To create a WebVTT hierarchical index in Aviary like the example above for an OHA 2021 [conference session](https://oralhistory.aviaryplatform.com/collections/1682/collection_resources/53215/index), simply create time ranges for the "parents" (will appear in bold type) that overlap subsequent time ranges. Those will appear as "children," indented with timecodes displayed. (All entries are linked to the media timecodes, whether or not they display timecodes.)
+To **create a WebVTT hierarchical index in Aviary** like the example above for an OHA 2021 [conference session](https://oralhistory.aviaryplatform.com/collections/1682/collection_resources/53215/index), simply create time ranges for the "parents" (which will appear in bold type without timecodes) that overlap subsequent time ranges. Those second tier entries will appear as "children," indented with timecodes displayed. (All entries are linked to the media timecodes, whether or not they display timecodes.)
 
 ```
 WEBVTT
