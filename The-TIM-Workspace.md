@@ -15,7 +15,7 @@ _The TIM Workspace_
 
 The most prominent area in the TIM Workspace is the TIM editor, where an indexer can type freely and insert timecodes for the current location of the playbar. In the TIM Editor, a user can build an index. The process involves establishing index time points at the beginning of a desired passage, and adding and arranging the descriptive text that will become metadata for those timecodes. Timecodes (see the **[Timecodes](#timecodes)** section, below) inserted in the text initially (typically blue in color, known as “general” timecodes) can be finalized (as black, large, bold, “segment break” timecodes). The other descriptive text related to the index points can be finalized as the timecodes are established or once all timecodes are established.
 
-Using [markdown](https://github.com/cartograforce/tim/wiki/Building-an-OHMS-or-Aviary-Index#markdown-for-ohmsxml-fields) language, the TIM Editor is a workspace for refining descriptive text into annotations, summaries, synopses, etc. in the media. All the timecodes and metadata for a media file can be moved into pre-existing indexing formats such as OHMS (see below), or environments that display WebVTT.
+Using [markdown](https://github.com/cartograforce/tim/wiki/Building-an-OHMS-or-Aviary-Index#markdown-for-ohmsxml-fields) language, the TIM Editor is a workspace for refining descriptive text into annotations, summaries, synopses, etc for an eventual index. All the timecodes and metadata for a media file can be moved into pre-existing indexing formats such as OHMS (see below), or environments that display WebVTT.
 
 ## Keyboard shortcuts for media and timecodes
 
