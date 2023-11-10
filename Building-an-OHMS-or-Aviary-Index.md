@@ -105,4 +105,4 @@ One system, the [Oral History Metadata Synchronizer (OHMS)](www.oralhistoryonlin
 
 Timecoded transcripts, particularly through the WebVTT/VTT format, also provide a data architecture and display format for timecode-level access to A/V media.
 
-**Methods, processes, styles, techniques, etc. for indexing are essentially beholden only to the architecture of existing formats and existing displays.** At the same time, creating indexes that function as dynamic, multimedia entities is a wide-open field that welcomes new data architectures and displays to be developed.
+**Methods, processes, styles, techniques, etc. for indexing are essentially beholden only to the architecture of existing formats and existing displays.** Creating indexes that function as dynamic, multimedia entities is a wide-open prospect that welcomes new data architectures and displays to be developed ad infinitum.
