@@ -18,7 +18,7 @@ The diagram below presents some different use case concepts for TIM and the majo
 
 _TIM use cases and functions._
 
-The TIM project is spearheaded by [Douglas Lambert](https://engineering.buffalo.edu/civil-structural-environmental/people/post-docs.html), currently a postdoc at the [University at Buffalo](https://www.buffalo.edu/), who previously worked with oral historian Michael Frisch developing an a/v indexing practice as a consulting firm called [The Randforce Associates](http://www.randforce.com/). Zack Ellis of [ThierStory](https://theirstory.io) partnered on the original development of TIM along with the [Centre for Contemporary and Digital History](https://www.c2dh.uni.lu/thinkering/timecode-indexing-module-creating-multimedia-access-oral-history) (see [Versions](https://github.com/cartograforce/tim#versions)).
+The TIM project is spearheaded by [Douglas Lambert](https://engineering.buffalo.edu/civil-structural-environmental/people/post-docs.html), currently a Research Scientist at the [University at Buffalo](https://www.linkedin.com/in/doug-lambert-6ab02510), who previously worked with oral historian Michael Frisch developing indexing practices through a consulting firm called [The Randforce Associates](http://www.randforce.com/). Zack Ellis of [ThierStory](https://theirstory.io) partnered on the original development of TIM along with the [Centre for Contemporary and Digital History](https://www.c2dh.uni.lu/thinkering/timecode-indexing-module-creating-multimedia-access-oral-history) (see [Versions](https://github.com/cartograforce/tim#versions)).
 
 ## What is Indexing?
 
