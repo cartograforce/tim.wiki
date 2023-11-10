@@ -2,7 +2,8 @@
 
 * Users have the option to rely primarily on listening to map out a/v content. Simply start typing and add timecodes from scratch.
 * Users can copy/paste any and all text and timecode assets that may exist to help build the index.
-* Timecode-linked transcripts can be brought into a neighboring pane to navigate the media, or parts of it (with timecodes) can be copy/pasted as part of building an index.
+* Timecode-linked transcripts can be brought into a neighboring pane and used for navigation through the media.
+* Portions of available timecode-linked transcripts (with or without timecodes) can be copy/pasted as part of building an index.
 
 ## Markdown
 
