@@ -8,7 +8,7 @@ _Workflow diagram for TIM_
 
 ## Starting in TIM
 
-To work in TIM, choose an option from the “Create” menu: - **New Project** - Provides a fresh Workspace.
+To work in TIM, choose an option from the “Create” menu: **New Project** provides a fresh Workspace.
 
 - **Sample Project** - Provides an example indexing project with markdown applied to the text and shown for five fields, readable in OHMS.xml. No media are loaded by default for the sample project.
 
