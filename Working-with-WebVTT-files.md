@@ -7,7 +7,7 @@ View a WebVTT index of an Oral History Association conference session below. **T
 ![WebVTT in Aviary](https://github.com/cartograforce/tim/blob/master/public/assets/04_WebVTTIndex.png)
 _Index in WebVTT format for a conference session from the [Oral History Association 2021 Annual Meeting](https://oralhistory.aviaryplatform.com/collection?)._
 
-### WebVTT syntax
+## WebVTT syntax
 
 WebVTT is written as a basic text file (saved as ".vtt") with a specific architecture, beginning with "WebVTT" as the first word on the first line. Time ranges for entries typically follow each other in sequence, with each entry separated by a paragraph break.
 
@@ -72,7 +72,7 @@ _Table: WebVTT syntax compared to OHMS.xml_
 |Location data |   | gpspoints|
 |Links |   |hyperlinks|
 
-### How to make a WebVTT in TIM
+## How to make a WebVTT in TIM
 
 **To develop a WebVTT file in TIM, simply copy/paste an existing WebVTT file into the TIM Editor and use it as a template.** In the TIM Editor, one can hand-edit entries, copy/paste them, check timecodes and adjust or overwrite them with more refined ones, etc.
 
