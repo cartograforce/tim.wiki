@@ -103,4 +103,6 @@ Creating indexes for audio/video content is a fairly open-ended process with no 
 
 One system, the [Oral History Metadata Synchronizer (OHMS)](www.oralhistoryonline.org) has been adopted widely because it provides a cost-effective delivery system for media access via timecode transcripts and indexing. OHMS continues to be a free system and is now housed within [Aviary](https://www.aviaryplatform.com/pricing), a system that also facilitates timecoded transcripts and indexing. Both systems use standardized frameworks, including OHMS.xml, CSV, or WebVTT for populating the multimedia displays for indexing.
 
-Methods, processes, styles, techniques, etc. for indexing are essentially beholden to the architecture of those displays. Timecoded transcripts, particularly through the WebVTT/VTT format, also provide a data architecture and display format for timecode-level A/V access to media. 
+Timecoded transcripts, particularly through the WebVTT/VTT format, also provide a data architecture and display format for timecode-level access to A/V media.
+
+**Methods, processes, styles, techniques, etc. for indexing are essentially beholden only to the architecture of existing formats and existing displays.** At the same time, creating indexes that function as dynamic, multimedia entities is a wide-open field that welcomes new data architectures and displays to be developed.
