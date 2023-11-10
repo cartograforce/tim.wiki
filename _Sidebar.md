@@ -43,7 +43,6 @@
 3. [Why WebVTT?](https://github.com/cartograforce/tim/wiki/Working-with-WebVTT-files#why-webvtt)
 4. [How to make a WebVTT in TIM](https://github.com/cartograforce/tim/wiki/Working-with-WebVTT-files#how-to-make-a-webvtt-in-tim)
 5. [Uploading OHMS.xml or WebVTT into Aviary](https://github.com/cartograforce/tim/wiki/Building-an-OHMS-or-Aviary-Index#uploading-ohmsxml-or-webvtt-into-aviary)
-6. [Notes on indexing methods, processes, styles, techniques, etc.](https://github.com/cartograforce/tim/wiki/Building-an-OHMS-or-Aviary-Index#notes-on-indexing-methods-processes-styles-techniques-etc)
 
 ### [Advanced Topics](https://github.com/cartograforce/tim/wiki/Advanced-Topics)
 1. [Settings](https://github.com/cartograforce/tim/wiki/Advanced-Topics#settings)
