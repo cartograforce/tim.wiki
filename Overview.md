@@ -49,7 +49,7 @@ Working with one a/v media file at a time, an indexer in TIM establishes periodi
 * Videos/media can be loaded from a local computer or accessed via URL
 * Indexing timecodes are in-text, actively linked to the media, and hand-editable
 * **Timecodes** and their associated **title, synopsis** and **keyword** fields can be defined in TIM and later viewed as an index in the [OHMS](https://www.oralhistoryonline.org/) or [Aviary](https://www.aviaryplatform.com/)[ ](https://www.aviaryplatform.com/)environments.
-* Using [markdown](https://www.markdownguide.org/getting-started/), described below, users define the index fields in TIM and transfer them to OHMS/Aviary via an xml file.
+* Using [markdown](https://www.markdownguide.org/getting-started/), described below, users define the index fields in TIM and transfer them to OHMS/Aviary via an xml file (or via CSV or VTT).
 * Users can add notes or transcripts, automated or professional, and when available, the system will recognize any timecodes in those texts.
 * Users can be non-technical or professional archivists, and the indexes for private use or public display.
 * In-progress work can be saved and retrieved in various formats (i.e., text, CSV, VTT), or as a project-level JSON file.
@@ -60,4 +60,4 @@ Index data can be sent to OHMS or Aviary as OHMS-formatted .xml files. Data can 
 
 ## Demonstration Video
 
-Zack Ellis of [TheirStory](https://theirstory.io) demonstrates TIM in a video he made, hosted by TheirStory on the Aviary platform. The video includes a timecode index for those who wish to read summaries of the themes in the video, and to browse the content non-linearly: [An introduction to TIM](https://theirstory.aviaryplatform.com/collections/926/collection_resources/32558/index).
+Zack Ellis of [TheirStory](https://theirstory.io) demonstrates TIM in a video he made, hosted by TheirStory on the Aviary platform. The video includes a timecode index (developed in TIM) for those who wish to read browse the video non-linearly: [An introduction to TIM](https://theirstory.aviaryplatform.com/collections/926/collection_resources/32558/index).
