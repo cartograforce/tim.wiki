@@ -22,7 +22,7 @@ An index developed in TIM can also be viewed in a spreadsheet environment, via a
 TIM has capabilities for indexing media beside oral history interviews. 
 
 * TIM can function as a **free-form personal note taking tool**. Type freely and add/remove timecodes in the [Tim Editor](https://github.com/cartograforce/tim/wiki/The-TIM-Workspace#the-tim-editor-workspace-for-affiliating-text-and-timecodes) and save/retrieve work as JSON files, as with any TIM project. 
-* TIM can be used to create timecoded transcripts or subtitle/closed caption files by saving as VTT files.
-* WebVTT files, which are text-based, can be generated from scratch or imported as text, and simply copy/pasted out of TIM for use elsewhere. (For indexing, WebVTT files only have 3-4 fields: timecode, title, description).
-* Aviary has capabilities to display WebVTT indexes as a two-tiered hierarchy. Douglas Lambert gave an example of this when he created 5 different indexes for the same Zoom-recorded conference session, the [Oral History Association annual meeting, 2021](https://oralhistoryreview.org/lambert-ohi/).
-* See the variations on indexes (and timecoded transcripts) for the OHA conference session in [Aviary](https://oralhistory.aviaryplatform.com/collections/1682/collection_resources/53215/index).
+* **TIM can be used to create timecoded transcripts or subtitle/closed caption files by saving as VTT files.**
+* **WebVTT files** are text-based and **can be generated from scratch or imported as text in TIM**, and simply copy/pasted out of TIM for use elsewhere. (Note that when used for indexing, WebVTT files only have 3-4 fields: timecode, title, description).
+* Aviary has capabilities to display **WebVTT indexes as a two-tiered hierarchy**. Douglas Lambert gave an example of this when he created 5 different indexes for the same Zoom-recorded conference session: the [Oral History Association annual meeting, 2021](https://oralhistoryreview.org/lambert-ohi/).
+* See the various OHA conference session indexes and timecoded transcripts in [Aviary](https://oralhistory.aviaryplatform.com/collections/1682/collection_resources/53215/index).
