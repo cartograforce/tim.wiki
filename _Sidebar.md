@@ -35,6 +35,7 @@
 3. [The Preview Area](https://github.com/cartograforce/tim/wiki/Building-an-OHMS-or-Aviary-Index#the-preview-area)
 4. [Exporting to OHMS or Aviary via OHMS.xml, CSV, or VTT](https://github.com/cartograforce/tim/wiki/Building-an-OHMS-or-Aviary-Index#exporting-to-ohms-or-aviary-via-ohmsxml-csv-or-vtt)
 5. [Uploading OHMS.xml or CSV into "OHMS in Aviary"](https://github.com/cartograforce/tim/wiki/Building-an-OHMS-or-Aviary-Index#uploading-ohmsxml-or-csv-into-ohms-in-aviary)
+6. [Notes on indexing methods, processes, styles, techniques, etc.](https://github.com/cartograforce/tim/wiki/Building-an-OHMS-or-Aviary-Index#notes-on-indexing-methods-processes-styles-techniques-etc)
 
 ### [Working with WebVTT files](https://github.com/cartograforce/tim/wiki/Working-with-WebVTT-files)
 1. [WebVTT as alternate to OHMS.xml](https://github.com/cartograforce/tim/wiki/Working-with-WebVTT-files#webvtt-as-alternate-to-ohmsxml)
