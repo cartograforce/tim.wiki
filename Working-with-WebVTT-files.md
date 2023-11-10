@@ -1,4 +1,4 @@
-## Creating and editing WebVTT files
+## WebVTT as alternate to OHMS.xml
 
 TIM can be used to create and edit WebVTT files, a format typically used for video subtitles. The [Aviary Platform](https://www.aviaryplatform.com/) can display WebVTT indexes composed in the [TIM Editor](https://github.com/cartograforce/tim/wiki/The-TIM-Workspace#The-TIM-Editor), and in hierarchical form. WebVTT is one of several ways to represent long-form audio/video content, like conference sessions, as described in the [Oral History Review](https://oralhistoryreview.org/lambert-ohi/) by [Douglas Lambert](https://orcid.org/0000-0003-3896-8685).
 
