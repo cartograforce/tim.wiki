@@ -33,9 +33,9 @@ With the media player at the desired point, and the cursor in the TIM Editor:
 The skip forward or back increment (in seconds) can be adjusted in “Settings”. Note that for these functions, the modifier key is "control" on both Macs and PCs.
 
 **Modes of working**
-* Left hand: Esc. key at the ready for stop start
+* Left hand: Keep the Esc. key at the ready for stopping and starting the media
 * Cursor in TIM Editor for typing but also adding timecodes.
-* If using multiple, click ctrl shift J just after the desired point (distance between the four timecodes can be edited in Settings)
+* If using multiple timecodes, click "ctrl + shift + J" just after the desired point (distance between the four timecodes can be edited in Settings)
 
 ## Timecodes
 
