@@ -27,7 +27,7 @@ The theory and practice that led to the creation of TIM evolved primarily from t
 **An index is an asset for its creators or public users in many ways:**
 
 * An index provides summarizing text, more readable than a transcript
-* Indexing at the timecode level offers a visual, browseable overview of long media files
+* Indexing at the timecode level can offer a visual, browseable overview of long media files
 * Indexing allows for improved access to specific themes across interviews/collections
 * An index favors the use of practical, meaningful labeling in natural language, rather than relying only on language that is strictly literal, as is found in transcripts
 * Indexing can make more interviews publically accessible with fewer resources compared to traditional transcript approaches
