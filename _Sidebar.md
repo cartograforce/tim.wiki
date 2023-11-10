@@ -35,13 +35,15 @@
 3. [Exporting to OHMS or Aviary via OHMS.xml](https://github.com/cartograforce/tim/wiki/Building-an-OHMS-or-Aviary-Index#exporting-to-ohms-or-aviary-via-ohmsxml)
 4. [Uploading OHMS.xml into Aviary](https://github.com/cartograforce/tim/wiki/Building-an-OHMS-or-Aviary-Index#uploading-ohmsxml-into-aviary)
 
+### [Creating and editing WebVTT files](https://github.com/cartograforce/tim/wiki/Advanced-Topics#creating-and-editing-webvtt-files)
+1.
+2. 
+3. 
 
 ### [Advanced Topics](https://github.com/cartograforce/tim/wiki/Advanced-Topics)
 1. [Settings](https://github.com/cartograforce/tim/wiki/Advanced-Topics#settings)
-2. [Creating and editing WebVTT files](https://github.com/cartograforce/tim/wiki/Advanced-Topics#creating-and-editing-webvtt-files)
-#### [WebVTT syntax](https://github.com/cartograforce/tim/wiki/Advanced-Topics#webvtt-syntax)
-3. [TIM via Command Line](https://github.com/cartograforce/tim/wiki/Advanced-Topics#tim-via-command-line)
-4. [Structure of TIM's JSON File](https://github.com/cartograforce/tim/wiki/Advanced-Topics#structure-of-tims-json-file)
+2. [TIM via Command Line](https://github.com/cartograforce/tim/wiki/Advanced-Topics#tim-via-command-line)
+3. [Structure of TIM's JSON File](https://github.com/cartograforce/tim/wiki/Advanced-Topics#structure-of-tims-json-file)
 
 ### [Future Expansion](https://github.com/cartograforce/tim/wiki/Future-Expansion)
 * Coming soon
