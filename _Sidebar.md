@@ -39,6 +39,7 @@
 ### [Advanced Topics](https://github.com/cartograforce/tim/wiki/Advanced-Topics)
 1. [Settings](https://github.com/cartograforce/tim/wiki/Advanced-Topics#settings)
 2. [Creating and editing WebVTT files](https://github.com/cartograforce/tim/wiki/Advanced-Topics#creating-and-editing-webvtt-files)
+#### [WebVTT syntax](https://github.com/cartograforce/tim/wiki/Advanced-Topics#webvtt-syntax)
 3. [TIM via Command Line](https://github.com/cartograforce/tim/wiki/Advanced-Topics#tim-via-command-line)
 4. [Structure of TIM's JSON File](https://github.com/cartograforce/tim/wiki/Advanced-Topics#structure-of-tims-json-file)
 
