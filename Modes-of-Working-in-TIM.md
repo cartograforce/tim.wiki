@@ -19,4 +19,9 @@ An index developed in TIM can also be viewed in a spreadsheet environment, via a
 
 ## TIM beyond oral history
 
-TIM has capabilities for indexing media beside oral history interviews. For example, TIM can function as a **free-form personal note taking tool** simply by saving and retrieving the JSON at the TIM project level. TIM can also be used to create timecoded transcripts, subtitle / closed caption files, or other custom **3-field indexes (timecode, title, description)**, by saving as VTT files. (WebVTT files, which are text-based, can also be generated from scratch or imported as text, and simply copy/pasted out of TIM for use elsewhere.)
+TIM has capabilities for indexing media beside oral history interviews. 
+
+* TIM can function as a **free-form personal note taking tool** simply by saving and retrieving the JSON at the TIM project level. 
+* TIM can be used to create timecoded transcripts, subtitle / closed caption files, or other custom **3-field indexes (timecode, title, description)**, by saving as VTT files. 
+* WebVTT files, which are text-based, can also be generated from scratch or imported as text, and simply copy/pasted out of TIM for use elsewhere.
+* Aviary has capabilities to display WebVTT indexes as a two-tiered hierarchy. Douglas Lambert gave an example of this when he created 5 different indexes for the same Zoom-recorded conference session, discussed [here](https://oralhistoryreview.org/lambert-ohi/). See the optional indexes (and trimecoded transcripts) in the "Index" and "Transcript" tab in [Aviary](https://oralhistory.aviaryplatform.com/collections/1682/collection_resources/53215).
