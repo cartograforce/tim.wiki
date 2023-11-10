@@ -1,4 +1,4 @@
-TIM is browser-based and can be run from any compatible web browser. Assuming a user has stable internet connection, convenient and reliable access to the web-based TIM app can be found here: <https://cartograforce.github.io/tim/>. TIM can also be run offline, though still via a local browser without an internet connection (or when a local installation is desired for other reasons). See [Advanced Topics](https://github.com/cartograforce/tim/wiki/Advanced-Topics) for local installation instructions. 
+TIM is browser-based and can be run from any compatible web browser. Assuming a user has stable internet connection, convenient and reliable access to the web-based TIM app can be found here: <https://cartograforce.github.io/tim/>. TIM can also be run offline, though it still uses a local browser as the interface. See [Advanced Topics](https://github.com/cartograforce/tim/wiki/Advanced-Topics) for local installation instructions. 
 
 Below is a workflow diagram for TIM that expands on the [Conceptual Diagram](https://github.com/cartograforce/tim/wiki/Overview) for TIM, indicating some additional details about creating and managing TIM projects.
 
