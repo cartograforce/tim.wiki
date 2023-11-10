@@ -35,7 +35,7 @@
 3. [Exporting to OHMS or Aviary via OHMS.xml](https://github.com/cartograforce/tim/wiki/Building-an-OHMS-or-Aviary-Index#exporting-to-ohms-or-aviary-via-ohmsxml)
 4. [Uploading OHMS.xml into Aviary](https://github.com/cartograforce/tim/wiki/Building-an-OHMS-or-Aviary-Index#uploading-ohmsxml-into-aviary)
 
-### [Creating and editing WebVTT files](https://github.com/cartograforce/tim/wiki/Creating-and-editing-WebVTT-files)
+### [Working with WebVTT files](https://github.com/cartograforce/tim/wiki/Working-with-WebVTT-files)
 1. 
 2. 
 3. 
