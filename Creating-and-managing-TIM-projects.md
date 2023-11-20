@@ -19,7 +19,7 @@ To work in TIM, choose an option from the “Create” menu: **New Project** pr
   - When importing a Project JSON file, you must explicitly select “**JSON**” at the very bottom of the drop-down menu.
   - Other document types in this menu are rarely used. They may be removed in the next version of TIM.
 
-![](https://user-images.githubusercontent.com/44659242/231949872-f8871c0a-4ebb-4221-95aa-991e5a53fcec.png)
+![TIM web app homepage](https://github.com/cartograforce/TIM-Wiki-images/blob/eb32c537450a0f9340195571240e637b2782154e/TIM-create-menu.png)
 _The Create menu allows users to start a new project or continue a previously created JSON-saved project._
 
 ## Load video
@@ -42,14 +42,14 @@ Load video via URL
 	* *If the media file loads properly a green check mark icon will appear at the end of the URL. If TIM is not able to load a media file from the URL, a red warning icon will appear instead.*
 
 
-![](https://user-images.githubusercontent.com/44659242/231949945-bcfdae5c-3890-4eb7-a796-90dc4053f814.png)
+![TIM blank project](https://github.com/cartograforce/TIM-Wiki-images/blob/eb32c537450a0f9340195571240e637b2782154e/TIM-blank-project.png)
 _Options for loading media in TIM._
 
 ## Saving your work in TIM
 
 TIM is a web-based application for modern browsers, i.e., it functions entirely "client-side" with no database required, meaning **there is no available file storage**. Files auto-saved in TIM are kept within the local computer in the browser’s local, short-term storage. Users need to actively manage TIM files individually by exporting and importing “Project JSON” files. Active TIM projects can be saved in JSON format, which retains the location of the active media file, of any transcript active in the transcript area, and of the contents of the notes field of the TIM Editor and its markdown code. Projects can be saved and exported as JSON by clicking the save icon button on the top right corner of the page, or selected as an option under the “Export” icon next to it. (Note: if transcript or media files associated with a particular Project JSON file get moved on your local computer between uses, they will need to be located and reloaded when the project is reopened. Naming your media, .vtt files, and the Project JSON file in a way that explicitly identifies the content in natural language and with version numbers (e.g., interviewee name + date worked on) is helpful in retrieving these indexes over time.
 
-![](https://user-images.githubusercontent.com/44659242/231950236-4106e4fb-fffa-4c03-9081-3d974b27dc71.png)
+![TIM Save button](https://github.com/cartograforce/TIM-Wiki-images/blob/045940ac5f116cefa8a7d0a9a075bc4b38ec8372/TIM-save-button.png)
 _Location of the “Save” button, to save as “Project JSON”_
 
 For creating OHMS/Aviary indexes, marked-down text in TIM needs to be saved as “XML (OHMS)” files (see “Building an OHMS or Aviary index” below). Data can also be formulated as closed captioning or subtitle formats (.vtt files) or in generic formats (.txt and .csv) for a variety of uses. 
