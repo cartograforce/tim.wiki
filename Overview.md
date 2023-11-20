@@ -2,8 +2,7 @@
 
 The **Timecode Indexing Module (TIM)** is a browser-based tool for creating, editing and formatting metadata for multimedia documents, specifically **text-and-timecode-based “indexes”** for oral histories and other long-form audio or video (a/v). TIM features a flexible workspace for editing text and timecode assets in the **production of indexes and synchronized transcripts**. Users can apply markdown language to populate timecode-level metadata for the OHMS.xml or WebVTT formats. A conceptual diagram of TIM’s general capabilities is given below. 
 
-[![Conceptual Diagram](https://github.com/cartograforce/TIM-Wiki-images/blob/ab014585405ba4762bea83324b33e14a7a3ec8ac/TIM-Editor-Overview.png?raw=true)](https://github.com/cartograforce/TIM-Wiki-images/blob/ab014585405ba4762bea83324b33e14a7a3ec8ac/TIM-Editor-Overview.png?raw=true)
-
+[![Conceptual Diagram](https://github.com/cartograforce/TIM-Wiki-images/blob/ab014585405ba4762bea83324b33e14a7a3ec8ac/TIM-Editor-Overview.png?raw=true)](https://github.com/cartograforce/TIM-Wiki-images/blob/ab014585405ba4762bea83324b33e14a7a3ec8ac/TIM-Editor-Overview.png?raw=true)\
 _Conceptual diagram of the Timecode Indexing Module (TIM)._
 
 TIM includes many features ideal for indexing [oral history](https://oralhistory.org/about/) interviews and works with the indexing architecture for [OHMS](https://www.oralhistoryonline.org/) (the Oral History Metadata Synchronizer). Users parse timecodes and text in the [TIM Editor](https://github.com/cartograforce/tim/The-TIM-Workspace#The-TIM-Editor-workspace-for-editing-text-and-timecodes) into key OHMS metadata fields (i.e., timecodes, titles, synopses, keywords, and notes/partial transcript). Using OHMS’ XML file format (based on the [OHMS.xsd metadata schema](https://www.oralhistoryonline.org/documentation/)), data can be moved in and out to one or more oral history timecode index environments, most commonly the [OHMS Viewer](https://www.oralhistoryonline.org/documentation/).  
@@ -14,9 +13,8 @@ TIM can also be used to refine [automatic speech recognition](https://en.wikiped
 
 The diagram below presents some different use case concepts for TIM and the major TIM functions pertaining to each. The “OHMS.xml indexers” use case is the primary scenario for which TIM was built, and the “ASR transcript editors” has been pursued by some users. The remaining two use cases are experimental scenarios for which informal examples exist. Deeper descriptions of these uses and additional use cases are discussed here.
 
-[![TIM use cases and functions](https://github.com/cartograforce/TIM-Wiki-images/blob/fa8392267bab100c5ec8c519913537d87a3df262/TIM-Use-Cases-Diagram.png?raw=true)](https://github.com/cartograforce/TIM-Wiki-images/blob/fa8392267bab100c5ec8c519913537d87a3df262/TIM-Use-Cases-Diagram.png?raw=true)
-
-_TIM use cases and functions._
+[![TIM use cases and functions](https://github.com/cartograforce/TIM-Wiki-images/blob/fa8392267bab100c5ec8c519913537d87a3df262/TIM-Use-Cases-Diagram.png?raw=true)](https://github.com/cartograforce/TIM-Wiki-images/blob/fa8392267bab100c5ec8c519913537d87a3df262/TIM-Use-Cases-Diagram.png?raw=true)\
+_TIM use cases and functions_
 
 The TIM project is spearheaded by [Douglas Lambert](https://engineering.buffalo.edu/civil-structural-environmental/people/post-docs.html), currently a Research Scientist at the [University at Buffalo](https://www.linkedin.com/in/doug-lambert-6ab02510), who previously worked with oral historian Michael Frisch developing indexing practices through a consulting firm called [The Randforce Associates](http://www.randforce.com/). Zack Ellis of [ThierStory](https://theirstory.io) partnered on the original development of TIM along with the [Centre for Contemporary and Digital History](https://www.c2dh.uni.lu/thinkering/timecode-indexing-module-creating-multimedia-access-oral-history) (see [Versions](https://github.com/cartograforce/tim#versions)).
 
