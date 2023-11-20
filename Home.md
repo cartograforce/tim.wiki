@@ -39,7 +39,7 @@ For establishing and refining timecodes in TIM, **users can**:
 
 2. **Establish/Load/Save JSON Project File:** In the **Create** menu, click the **New project** button to begin a new TIM indexing project, or click the **Import** button to upload a saved TIM project file in JSON format. To save your TIM project, click the "floppy disk" **Save** icon at the top right of the project window. This will save your work as a JSON file on your local computer which can then be loaded and edited again later. ***Note:*** Because TIM works with files stored on your local computer and does not upload your work to a server, it's important that local media and JSON files are not moved or renamed within your computer's file system. If files are moved or renamed, opening a saved TIM project from a JSON file will display an error.
 
-![Web app home page](https://user-images.githubusercontent.com/44659242/231949872-f8871c0a-4ebb-4221-95aa-991e5a53fcec.png)
+![Web app home page](https://github.com/cartograforce/TIM-Wiki-images/blob/d4168ce7db32bc685a2165bde1425803f0253a31/TIM-web-app-homepage.png)
 *The TIM web app start menu*
 
 3. **Load Media:** In an empty TIM project, click the *Choose* **media file** button to load an audio or video file from your local computer *OR* under *"or load URL"*, paste the direct URL of a media file hosted on the web and click the **Load** button. You can load any media file that has playback support in your browser. 
