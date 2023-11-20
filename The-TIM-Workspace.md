@@ -8,7 +8,7 @@ The workspace consists of 3 components:
 2. **Media Player** - An embedded software-based element that allows playback of a/v content.
 3. **Timeline** - A second video progress bar for the media player, enlarged for better visualization and navigation. It displays all marked down timecodes, color-coded.
 
-![The TIM Workspace](https://user-images.githubusercontent.com/44659242/231950347-f57d99a4-2bc1-48bb-a657-a6bcb141cd29.png)\
+![The TIM Workspace](https://github.com/cartograforce/TIM-Wiki-images/blob/045940ac5f116cefa8a7d0a9a075bc4b38ec8372/TIM-workspace.png)
 _The TIM Workspace_
 
 ## The TIM Editor: workspace for affiliating text and timecodes
