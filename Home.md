@@ -25,7 +25,7 @@ For establishing and refining timecodes in TIM, **users can**:
 
 **TIM is browser-based with no username/password required.** This means work must be actively saved to a local computer drive before closing the active browser tab.
 
-**TIM facilitates integration of ASR outputs to produce indexes, or to refine and complete transcripts.** Transcripts also can facilitate the creation of indexes by providing an initial timecoded text map of the material, or be drawn upon to populate the fields in an index. (See [Oral History Indexing](https://www.tandfonline.com/doi/abs/10.1080/00940798.2023.2235000).)
+**TIM facilitates integration of ASR outputs to produce indexes, or to refine and complete transcripts.** Transcripts also can facilitate the creation of indexes by providing an initial timecoded text map of the material, or can be drawn upon to populate the fields in an index. (See [Oral History Indexing](https://www.tandfonline.com/doi/abs/10.1080/00940798.2023.2235000).)
 
 **TIM is an ideal environment for editing indexes and timecode transcripts using the WebVTT data format.** WebVTT can be generated using [TIM’s Markdown syntax] (link internal]) (only timestamp, title, synopsis) or by editing an existing WebVTT file as text.  When displayed in Aviary, a WebVTT index can be formulated with a two-layer “parent/child” arrangement, creating unique options for representing recorded events as an index. See an example for an online conference session, created in TIM: [Zoom Video from OHA roundtable discussion, 2021](https://oralhistory.aviaryplatform.com/collections/1682/collection_resources/53215/index).
 
@@ -37,7 +37,7 @@ For establishing and refining timecodes in TIM, **users can**:
 
 1. **App Location:** Go to **[https://cartograforce.github.io/tim/](https://cartograforce.github.io/tim/)** to load the web app in your browser window.
 
-2. **Establish/Load/Save JSON Project File:** In the **Create** menu, click the **New project** button to begin a new TIM indexing project, or click the **Import** button to upload a saved TIM project file in JSON format. To save your TIM project, click the "floppy disk" **Save** icon at the top right of the project window. This will save your work as a JSON file on your local computer which can then be loaded and edited again later. ***Note:*** Because TIM works with files stored on your local computer and does not upload your work to a server, it's important that local media and JSON files are not moved or renamed within your computer's file system. If files are moved or renamed, opening a saved TIM project from a JSON file will display an error.
+2. **Establish / Load / Save JSON Project File:** In the **Create** menu, click the **New project** button to begin a new TIM indexing project, or click the **Import** button to upload a saved TIM project file in JSON format. To save your TIM project, click the "floppy disk" **Save** icon at the top right of the project window. This will save your work as a JSON file on your local computer which can then be loaded and edited again later. ***Note:*** Because TIM works with files stored on your local computer and does not upload your work to a server, it's important that local media and JSON files are not moved or renamed within your computer's file system. If files are moved or renamed, opening a saved TIM project from a JSON file will display an error.
 
 ![Web app home page](https://github.com/cartograforce/TIM-Wiki-images/blob/d4168ce7db32bc685a2165bde1425803f0253a31/TIM-web-app-homepage.png?raw=true)\
 _The TIM web app start menu_
