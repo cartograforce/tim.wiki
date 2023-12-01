@@ -1,12 +1,15 @@
 ## Introduction
 
-**Timecode Indexing Module (TIM): App for creating and editing OHMS XML (and other A/V index formats)**
+**Timecode Indexing Module (TIM): App for creating and editing OHMS XML and other A/V timecode index formats**
 
-**TIM** is a workspace for **creating, developing, and refining timecodes and other metadata** for multimedia audio/video interfaces. Timecode indexes can be added simply by typing keyboard shortcut commands and descriptive text/keywords/synopses in the editing window at any point in the media file. 
+**TIM** is a workspace for **creating, developing, and refining timecodes and other metadata** for multimedia index displays for audio/video (A/V). TIM was built as an alternative editing interface for [OHMS]( http://www.oralhistoryonline.org/), the [Oral History Metadata Synchronizer]( http://www.oralhistoryonline.org/). It is also ideal for working with WebVTT files, a format originally used for closed caption / subtitling that can also be used as a structure for A/V timecode indexes (see [example](https://oralhistoryreview.org/lambert-ohi/)).  
+
+TIM features a text editing environment that combines timecodes in-text so that indexers can move fluidly within and across and index under construction. Descriptive text/keywords/synopses can be built without interfere dialogues or windows to click in and out of. Timecodes can be added or adjusted using the media player or by hand in-text, and keyboard shortcuts and commands make these processes possible while typing/composing index content. 
 
 Jump right in with the **[Quick Start Instructions](#quick-start-instructions)** below, or see the **[Wiki topics](https://github.com/cartograforce/tim/wiki)** sidebar menu for full user guide and documentation.
 
-This version of **TIM** is a React app forked from the [Centre for Contemporary and Digital History (C²DH)](https://github.com/C2DH) and is maintained by [Douglas Lambert](https://github.com/cartograforce). 
+This version of **TIM** is a React app forked from the [Centre for Contemporary and Digital History (C²DH)](https://github.com/C2DH) and is maintained by [Douglas Lambert](https://github.com/cartograforce) at the University at Buffalo, New York (bert@buffalo.edu).
+
 
 ## About TIM and A/V media transcription and indexing 
 **TIM is a workspace for refining timecodes and other metadata for  audio/video (A/V) index interfaces.** It allows users to create custom indexes by defining thematic access points along media timelines/playbars. Working in TIM’s free-form text and timecode editor, indexers can work iteratively to listen, type summaries, draw from Automatic Speech Recognition (ASR) transcripts, and establish timestamps for sequential segments.  Establishing the appropriate metadata in TIM, timecoded indexes can be displayed in the [OHMS](https://www.oralhistoryonline.org/) platform, designed for archival oral histories online, or on the [Aviary Platform](https://www.aviaryplatform.com/), a content management system (CMS) that allows display of oral history or other index formats. For OHMS’ oral history style indexes, as defined in the OHMS.xsd metadata schema, **users can**:
