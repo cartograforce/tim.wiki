@@ -4,7 +4,7 @@
 
 **TIM** is a workspace for **creating, developing, and refining timecodes and other metadata** for multimedia index displays for audio/video (A/V). TIM was built as an alternative editing interface for OHMS, the [Oral History Metadata Synchronizer]( http://www.oralhistoryonline.org/). It is also ideal for working with WebVTT files, a format used for closed caption / subtitling that can function as a structure for A/V timecode indexes. (See examples of parallel OHMS and WebVTT indexes in [this article](https://oralhistoryreview.org/lambert-ohi/) and directly here on the [Aviary Platform](https://lohi.aviaryplatform.com/collections/1228/collection_resources/73562/index).)
 
-TIM features a editing environment that is all text-based so indexers can move fluidly within and across an index under construction and manage timecodes in flexible ways. Descriptive text/keywords/synopses and timecodes can be added or adjusted using by typing and using [Markdown] syntax. Keyboard shortcuts and commands allow the user to control the media player while typing/composing index content. 
+TIM features an editing environment that is all text-based, so indexers can move fluidly within and across an index under construction and manage timecodes in flexible ways. Descriptive text/keywords/synopses and timecodes are established using [Markdown](https://en.wikipedia.org/wiki/Markdown) syntax. Keyboard shortcuts and commands allow the user to control the media player while typing/composing index content. 
 
 Jump right in with the **[Quick Start Instructions](#quick-start-instructions)** below, or see the **[Wiki topics](https://github.com/cartograforce/tim/wiki)** sidebar menu for full user guide and documentation.
 
