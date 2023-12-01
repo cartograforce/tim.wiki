@@ -5,7 +5,7 @@ TIM Workspace is the entire browser page of the application that contains the to
 The workspace consists of 3 components:
 
 1. **TIM Editor** - A free-form editing environment for text, with timecode insertion and recognition capabilities.
-2. **Media Player** - An embedded software-based element that allows playback of a/v content.
+2. **Media Player** - An embedded software-based element that allows playback of A/V content.
 3. **Timeline** - A second video progress bar for the media player, enlarged for better visualization and navigation. It displays all marked down timecodes, color-coded.
 
 ![The TIM Workspace](https://github.com/cartograforce/TIM-Wiki-images/blob/045940ac5f116cefa8a7d0a9a075bc4b38ec8372/TIM-workspace.png?raw=true)\
