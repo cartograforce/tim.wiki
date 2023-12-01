@@ -37,7 +37,7 @@ For establishing and refining timecodes in TIM, **users can**:
 
 1. **App Location:** Go to **[https://cartograforce.github.io/tim/](https://cartograforce.github.io/tim/)** to load the web app in your browser window.
 
-2. **Establish / Load / Save JSON Project File:** In the **Create** menu, click the **New project** button to begin a new TIM indexing project, or click the **Import** button to upload a saved TIM project file in JSON format. To save your TIM project, click the "floppy disk" **Save** icon at the top right of the project window. This will save your work as a JSON file on your local computer which can then be loaded and edited again later. 
+2. **Establish / Load / Save JSON Project File:** In the **Create** menu, click the **New project** button to begin a new TIM indexing project, or click the **Import** button to upload a saved TIM project file in JSON format. To save your TIM project, click the "floppy disk" **Save** icon at the top right of the project window. Alternatively, **Export** the work as "Project JSON." This will save your work as a JSON file on your local computer which can then be loaded and edited again later. This will save your work as a JSON file on your local computer which can then be loaded and edited again later. 
 <br>***Note:*** Because TIM works with files stored on your local computer and does not upload your work to a server, it is important that local media and JSON files be mindfully placed within your computer's file system so they can be found.
 
 ![Web app home page](https://github.com/cartograforce/TIM-Wiki-images/blob/d4168ce7db32bc685a2165bde1425803f0253a31/TIM-web-app-homepage.png?raw=true)\
@@ -107,9 +107,7 @@ _Markdown formatting in TIM Notes view_
 
 ****Note: WebVTT captions are displayed during the duration of the media file in between timecode markers. It is not necessary in TIM to add an ending timecode marker. The ending is assumed to be at the start of the next timecode marker. If no milliseconds suffix is added in TIM, the caption will begin at .000 by default when exported to WebVTT***
 
-9. To save your TIM project, click the "floppy disk" **Save** icon at the top right of the project window. This will save your work as a JSON file on your local computer which can then be loaded and edited again later. ***Note:*** Because TIM works with files stored on your local computer and does not upload your work to a server, it's important that local media and JSON files are not moved or renamed within your computer's file system. If files are moved or renamed, opening a saved TIM project from a JSON file will display an error. 
-
-10. TIM can export your work to one of several different formats for use in other applications. Click the "right arrow" **Export** icon at the top right of the project window. A pop-up will display the current export options in a drop-down menu including:
+8. TIM can export your work to one of several different formats for use in other applications. Click the "right arrow" **Export** icon at the top right of the project window. A pop-up will display the current export options in a drop-down menu including:
 	* Text (Markdown)
 	* CSV
 	* XML (OHMS)
