@@ -62,7 +62,7 @@ _The TIM project window workspace_
 	
 	* When occupying its own line with no other text, a timecode with appear in black, bold, and enlarged in **[HH:MM:SS]** format. This demarks a prospective segment in OHMS.xml and maps to OHMS' "time" field for a particular segment--called a "tag" in OHMS.
 	
-	* General timecodes can be placed anywhere in the text and will appear with a blue highlight, and a corresponding blue dot will appear in the toolbar **Timeline**.
+	* General timecodes can be placed anywhere in the text and will appear with a blue highlight, and a corresponding blue dot will appear in the toolbar **timeline**.
 	* Timecodes highlighted with a **pink background** are not correctly formated for inclusion on the TIM timeline and need to be put in [HH:MM:SS] format.
 	
 	* When actively developing an index or timecoded transcription in TIM, keystrokes are particularly convenient to use for controlling the media player and pulling media timecodes into the Notes/Editor area. See shortcuts below:
@@ -76,7 +76,7 @@ _The TIM project window workspace_
 |**CTRL + [**|Skip media file backward|Skip backward one second; interval adjustable in Settings. CTRL key for both Mac/Windows|
 |**CTRL + ]**|Skip media file forward|Skip forward one second; interval adjustable in Settings. CTRL key for both Mac/Windows|
 
-6. **OHMS.xml fields and Markdown Syntax:** Clicking on the **Preview** button at the top of the text editing window switches to **Preview** mode, where the OHMS.xml segment times and the **Notes** area [Markdown](https://en.wikipedia.org/wiki/Markdown) can be checked. Here, the title, synopsis, keywords, and partial transcript fields for each OHMS tag/segment appear in distinct input boxes for editing or new composition.
+6. **OHMS.xml fields and Markdown Syntax:** Clicking on the **Preview** button at the top of the text editing window switches to **Preview** mode, where the OHMS.xml segment times and the application of the [Markdown](https://en.wikipedia.org/wiki/Markdown) can be checked. Here, the title, synopsis, keywords, and partial transcript fields for each OHMS tag/segment appear in distinct input boxes for editing or new composition.
 
 ![TIM Preview mode](https://github.com/cartograforce/TIM-Wiki-images/blob/b187077c6381ed51ed5e2ee44801e1a5c6f2a5b8/TIM-preview-mode.png?raw=true)\
 _Editing metadata fields in the TIM Preview mode_
