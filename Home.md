@@ -19,11 +19,11 @@ For establishing and refining timecodes in TIM, **users can**:
 
 * **Insert timecodes in the TIM Editor from the media timeline**
 * **Hand-edit timecodes in-text**
-* **Use keyboard shortcuts to control the media play whilst typing**
+* **Control the media player using keyboard shortcuts whilst typing**
 
-**TIM facilitates indexing for individual interviews or whole collections, by non-technical users or professional archivists, and for private use or public consumption.** TIM was built for oral history indexing practice but can be applied to any long-form recorded audio or video files. Once in a multimedia environment like OHMS/Aviary or other CMS, indexes and timecode transcripts are interactive, synchronized, and searchable.
+**TIM facilitates indexing for individual interviews or whole collections, by non-technical users or professional archivists, and for private use or public consumption.** TIM was built for oral history indexing practice but can be applied to any long-form recorded audio or video files. Once displayed in a multimedia environment like OHMS/Aviary or other CMS, indexes and timecode transcripts are interactive, synchronized, and searchable.
 
-**TIM is browser-based with no username/password required.** However, this means work must be actively saved to a local computer drive before closing the active browser tab.
+**TIM is browser-based with no username/password required.** This means work must be actively saved to a local computer drive before closing the active browser tab.
 
 **TIM facilitates integration of ASR outputs to produce indexes, or to refine and complete transcripts.** This capability to integrate ASR is particularly relevant to oral history content, where word-for-word transcripts are highly valued. ASR transcripts also can facilitate the creation of indexes by providing an initial timecoded text map of the material. (See [Oral History Indexing](https://www.tandfonline.com/doi/abs/10.1080/00940798.2023.2235000).)
 
