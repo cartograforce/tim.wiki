@@ -37,7 +37,8 @@ For establishing and refining timecodes in TIM, **users can**:
 
 1. **App Location:** Go to **[https://cartograforce.github.io/tim/](https://cartograforce.github.io/tim/)** to load the web app in your browser window.
 
-2. **Establish / Load / Save JSON Project File:** In the **Create** menu, click the **New project** button to begin a new TIM indexing project, or click the **Import** button to upload a saved TIM project file in JSON format. To save your TIM project, click the "floppy disk" **Save** icon at the top right of the project window. This will save your work as a JSON file on your local computer which can then be loaded and edited again later. ***Note:*** Because TIM works with files stored on your local computer and does not upload your work to a server, it's important that local media and JSON files do not get moved or renamed within your computer's file system. If files are moved or renamed, opening a saved TIM project from a JSON file will display an error.
+2. **Establish / Load / Save JSON Project File:** In the **Create** menu, click the **New project** button to begin a new TIM indexing project, or click the **Import** button to upload a saved TIM project file in JSON format. To save your TIM project, click the "floppy disk" **Save** icon at the top right of the project window. This will save your work as a JSON file on your local computer which can then be loaded and edited again later. 
+<br>***Note:*** Because TIM works with files stored on your local computer and does not upload your work to a server, it's important that local media and JSON files be mindfully placed within your computer's file system so it can be found.
 
 ![Web app home page](https://github.com/cartograforce/TIM-Wiki-images/blob/d4168ce7db32bc685a2165bde1425803f0253a31/TIM-web-app-homepage.png?raw=true)\
 _The TIM web app start menu_
