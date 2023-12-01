@@ -25,7 +25,7 @@ For establishing and refining timecodes in TIM, **users can**:
 
 **TIM is browser-based with no username/password required.** This means work must be actively saved to a local computer drive before closing the active browser tab.
 
-**TIM facilitates integration of ASR outputs to produce indexes, or to refine and complete transcripts.** This capability to integrate ASR is particularly relevant to oral history content, where word-for-word transcripts are highly valued. ASR transcripts also can facilitate the creation of indexes by providing an initial timecoded text map of the material. (See [Oral History Indexing](https://www.tandfonline.com/doi/abs/10.1080/00940798.2023.2235000).)
+**TIM facilitates integration of ASR outputs to produce indexes, or to refine and complete transcripts.** Transcripts also can facilitate the creation of indexes by providing an initial timecoded text map of the material, or be drawn upon to populate the fields in an index. (See [Oral History Indexing](https://www.tandfonline.com/doi/abs/10.1080/00940798.2023.2235000).)
 
 **TIM is an ideal environment for editing indexes and timecode transcripts using the WebVTT data format.** WebVTT can be generated using [TIM’s Markdown syntax] (link internal]) (only timestamp, title, synopsis) or by editing an existing WebVTT file as text.  When displayed in Aviary, a WebVTT index can be formulated with a two-layer “parent/child” arrangement, creating unique options for representing recorded events as an index. See an example for an online conference session, created in TIM: [Zoom Video from OHA roundtable discussion, 2021](https://oralhistory.aviaryplatform.com/collections/1682/collection_resources/53215/index).
 
