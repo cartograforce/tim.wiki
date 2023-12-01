@@ -43,7 +43,7 @@ For establishing and refining timecodes in TIM, **users can**:
 ![Web app home page](https://github.com/cartograforce/TIM-Wiki-images/blob/d4168ce7db32bc685a2165bde1425803f0253a31/TIM-web-app-homepage.png?raw=true)\
 _The TIM web app start menu_
 
-3. **Load Media:** In an empty TIM project, click the *Choose* **media file** button to load an audio or video file from your local computer *OR* under *"or load URL"*, paste the direct URL of a media file hosted on the web and click the **Load** button. You can load any media file that has playback support in your browser. 
+3. **Load Media:** In an empty TIM project, click the *Choose* **media file** button to load an audio or video file from your local computer *OR*, under *"or load URL"*, paste the direct URL of a media file hosted on the web and click the **Load** button. You can load any media file that has playback support in your browser. 
 
 	* *YouTube, Vimeo, Soundcloud and various other media streaming platform page URLs can be pasted into the **URL** field as-is, others may require a direct link to the media file itself to load.*
 	* *If the media file loads properly a green check mark icon will appear at the end of the URL. If TIM is not able to load a media file from the URL, a red warning icon will appear instead.*
