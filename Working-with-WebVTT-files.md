@@ -4,7 +4,7 @@ TIM can be used to create and edit WebVTT files, a format typically used for vid
 
 View a WebVTT index of an Oral History Association conference session below. **To experience a live-linked WebVTT index in Aviary, select “Index in WebVTT Format (with parent/child hierarchy)” under the Index menu [here](https://oralhistory.aviaryplatform.com/collections/1682/collection_resources/53215/index).**
 
-![WebVTT in Aviary](https://github.com/cartograforce/tim/blob/master/public/assets/04_WebVTTIndex.png)
+![WebVTT in Aviary](https://github.com/cartograforce/TIM-Wiki-images/blob/78a2a12d0a88eb833937cc03e4f60ce15f331679/TIM-WebVTTIndex.png?raw=true)\
 _Index in WebVTT format for a conference session from the [Oral History Association 2021 Annual Meeting](https://oralhistory.aviaryplatform.com/collection?)._
 
 ## WebVTT syntax
