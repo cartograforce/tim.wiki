@@ -30,22 +30,22 @@ To use the same no-markdown “partial transcript” field as general notes, exp
 
 The figure below shows an example of a single segment of an oral history index, marked down using TIM’s markdown syntax in the TIM editor under the “Notes” text editing area:
 
-![Markdown for four fields for a single timecode in Notes area](https://user-images.githubusercontent.com/44659242/231952602-a2396e3f-de98-4a97-a941-92c9c7432a44.png)
+![Markdown for four fields for a single timecode in Notes area](https://github.com/cartograforce/TIM-Wiki-images/blob/de3bbefe6dbdf43cfda8da0cec2f8246756fe219/TIM-markdown-formatting.png?raw=true)\
 _Markdown for four fields for a single timecode point of an index in the TIM Editor Notes area._
 
 The Figures below show how the fields marked down in TIM appear in OHMS and Aviary:
 
-![Fields for an index marked down in TIM and migrated to an OHMS index display](https://user-images.githubusercontent.com/44659242/231952192-ebca5326-3fe1-493b-a2bb-0dc542eb9b86.png)
+![Fields for an index marked down in TIM and migrated to an OHMS index display](https://github.com/cartograforce/TIM-Wiki-images/blob/6d89683a52271f13bd2661380d6faab9dd21fdb6/TIM-fields-migrated-to-OHMS.png?raw=true)\
 _Fields for an index marked down in TIM and migrated to an OHMS index display._
 
-![Fields for an index marked down in TIM and migrated to an Aviary index display](https://user-images.githubusercontent.com/44659242/231952294-8ded37f3-0364-455a-9249-5b843da37ac3.png)
+![Fields for an index marked down in TIM and migrated to an Aviary index display](https://github.com/cartograforce/TIM-Wiki-images/blob/377a38e53e1d9b39308d0aa1b6ef3c981f53f311/TIM-fields-migrated-to-Aviary.png?raw=true)\
 _Fields for an index marked down in TIM and migrated to an Aviary index display._
 
 ## The Preview Area
 
 The **Preview** area in TIM was designed to allow indexers working with markdown to **proof their collection of entries** before exporting out of TIM. Changes made to fields in the **Preview** area automatically display with the appropriate markdown when the operator returns to **Notes** view. This means that "**Preview**" can be used as a WYSIWYG mode, editing fields that are delineated visually. Segment Break Timecodes must be established in **Notes**/markdown, but their associated **Title, Synopsis, Keyword** and **Notes** fields are available for editing or composition from scratch in **Preview**. 
 
-![Preview view in the TIM Editor provides a WYSIWYG view and editor for the four fields available for each index point, associated with segment break timecodes established by markdown in the notes area](https://user-images.githubusercontent.com/44659242/231961514-74c4403b-c1e0-4b58-a040-4f25b18e23ba.png)
+![Preview view in the TIM Editor provides a WYSIWYG view and editor for the four fields available for each index point, associated with segment break timecodes established by markdown in the notes area](https://github.com/cartograforce/TIM-Wiki-images/blob/be4e8d9e3000b40956a0bd24cb967e6db94b5483/TIM-the-Preview-area.png?raw=true)\
 _Preview view in the TIM Editor provides a WYSIWYG view and editor for the four fields available for each index point, associated with segment break timecodes established by markdown in the notes area._
 
 ## Exporting to OHMS or Aviary via OHMS.xml, CSV, or VTT
@@ -57,7 +57,7 @@ TIM editor notes that are marked down can be exported by following these steps:
 3. Click on the “**Choose Format**” dropdown menu and select the desired format.
 4. Click on the blue “**Export**” button to download to your local computer.
 
-![Export menu panel in TIM](https://user-images.githubusercontent.com/44659242/235052220-6a0e094f-b90d-430d-9aa8-6dd93d6a4755.png)
+![Export menu panel in TIM](https://github.com/cartograforce/TIM-Wiki-images/blob/338e31580870d6212dddaf8f7b9099909cde0438/TIM-export-menu.png?raw=true)\
 _Export menu panel in TIM._
 
 ## Uploading OHMS.xml or CSV into "OHMS in Aviary"
@@ -88,11 +88,11 @@ To add an index in Aviary:
 5. Users must provide a title for the index. **Titles cannot be changed unless the index is re-imported.** OPTIONAL: Type a description of the index. This text will appear at the top of the index in a small, bold font. **This text also cannot be changed unless the index is re-imported.**
 6. Once these fields have been populated click the blue **Upload Index** button to complete the process of importing.
 
-![A typical Aviary resource with the loaded media file, resource title, and resource description](https://user-images.githubusercontent.com/44659242/235052619-b0cb22f3-1f83-4a1d-8486-7eee2b6e6857.png)
+![A typical Aviary resource with the loaded media file, resource title, and resource description](https://github.com/cartograforce/TIM-Wiki-images/blob/2136353fc9c2d56a732832c2de0addb3e5964184/TIM-typical-Aviary-view.png?raw=true)\
 _A typical Aviary **Resource** with the loaded media file, resource title, and resource description._
 
-![The dropdown menu in the Aviary resource index tab](https://user-images.githubusercontent.com/44659242/235052726-ed863ac7-0527-4ffc-a204-c2d9bdffb794.png)
+![The dropdown menu in the Aviary resource index tab](https://github.com/cartograforce/TIM-Wiki-images/blob/e66c00dd0e21de9b468475891b69819c2ba0c054/TIM-Aviary-dropdown.png?raw=true)\
 _The dropdown menu under the **Index** tab provides index action options such as upload, create, delete, etc._
 
-![form allows index files to be uploaded to an Aviary resource](https://user-images.githubusercontent.com/44659242/235052790-4feed780-2de1-4ffb-b126-cb237a76e68a.png)
+![form allows index files to be uploaded to an Aviary resource](https://github.com/cartograforce/TIM-Wiki-images/blob/1eaed53f8db36ca7766ee0c941a057563d2b89e3/TIM-Aviary-upload-form.png?raw=true)\
 _This form is for entering a title for the index (required) and providing an optional description before uploading to an Aviary resource._
