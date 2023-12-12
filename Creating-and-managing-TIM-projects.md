@@ -2,7 +2,7 @@ TIM is browser-based and can be run from any compatible web browser. Assuming a 
 
 Below is a workflow diagram for TIM that expands on the [Conceptual Diagram](https://github.com/cartograforce/tim/wiki/Overview) for TIM, indicating some additional details about creating and managing TIM projects.
 
-[![TIM Workflow Diagram](https://github.com/cartograforce/TIM-Wiki-images/blob/6e2e159aa063fcf074c2eff60ebbaa29a4232eaa/TIM-Workflow-Diagram.png?raw=true)](https://github.com/cartograforce/TIM-Wiki-images/blob/6e2e159aa063fcf074c2eff60ebbaa29a4232eaa/TIM-Workflow-Diagram.png?raw=true)\
+[![TIM Workflow Diagram](https://github.com/cartograforce/TIM-Wiki-images/blob/90d654ca7ad4e6501b7ccec0a592ca5154e29771/TIM-Workflow-Diagram.png?raw=true)](https://github.com/cartograforce/TIM-Wiki-images/blob/90d654ca7ad4e6501b7ccec0a592ca5154e29771/TIM-Workflow-Diagram.png?raw=true)\
 _Workflow diagram for TIM_
 
 ## Starting in TIM
